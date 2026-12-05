@@ -1,0 +1,1850 @@
+{
+  "status": "FROZEN_EVALUATION_ONLY",
+  "designated_sdrl_rule": "M5_claude/frozen.json (Claude Opus 5.5, independently frozen per domain)",
+  "jobs": [
+    {
+      "id": "3d__common_hard__opus",
+      "domain": "3d",
+      "group": "common_hard",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "detailed": true
+    },
+    {
+      "id": "3d__common_hard_hold__opus_hold",
+      "domain": "3d",
+      "group": "common_hard_hold",
+      "method": "opus_hold",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000
+    },
+    {
+      "id": "3d__common_medium__opus",
+      "domain": "3d",
+      "group": "common_medium",
+      "method": "opus",
+      "bank": "banks/common_medium_3d.json",
+      "bank_sha256": "b0d62ba406e5b971ec57ae2488973b64e174609ddab7c0f224413abe964967eb",
+      "n": 1000
+    },
+    {
+      "id": "3d__independent_hard__opus",
+      "domain": "3d",
+      "group": "independent_hard",
+      "method": "opus",
+      "bank": "runtime/banks/independent_hard_3d.json",
+      "bank_sha256": "c1e894e1e0041470f70c7e7ab40e7de568c11fbd5ca8fc5cfafed3ce861ef915",
+      "n": 1000
+    },
+    {
+      "id": "3d__independent_hard__nn",
+      "domain": "3d",
+      "group": "independent_hard",
+      "method": "nn",
+      "bank": "runtime/banks/independent_hard_3d.json",
+      "bank_sha256": "c1e894e1e0041470f70c7e7ab40e7de568c11fbd5ca8fc5cfafed3ce861ef915",
+      "n": 1000
+    },
+    {
+      "id": "3d__independent_hard__pure",
+      "domain": "3d",
+      "group": "independent_hard",
+      "method": "pure",
+      "bank": "runtime/banks/independent_hard_3d.json",
+      "bank_sha256": "c1e894e1e0041470f70c7e7ab40e7de568c11fbd5ca8fc5cfafed3ce861ef915",
+      "n": 1000
+    },
+    {
+      "id": "3d__independent_hard__pn_residual",
+      "domain": "3d",
+      "group": "independent_hard",
+      "method": "pn_residual",
+      "bank": "runtime/banks/independent_hard_3d.json",
+      "bank_sha256": "c1e894e1e0041470f70c7e7ab40e7de568c11fbd5ca8fc5cfafed3ce861ef915",
+      "n": 1000
+    },
+    {
+      "id": "3d__C00__opus",
+      "domain": "3d",
+      "group": "C00",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C00.json",
+      "bank_sha256": "70e92601ff1d5e5c847929adfaaef8d0feef352feddcd12aab1561eb6d6c8357",
+      "n": 1000
+    },
+    {
+      "id": "3d__C01__opus",
+      "domain": "3d",
+      "group": "C01",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C01.json",
+      "bank_sha256": "e0bf5983f830a582fd5b5be3a00707cad152da2838a4a4bd91ea435f34b60dea",
+      "n": 1000
+    },
+    {
+      "id": "3d__C02__opus",
+      "domain": "3d",
+      "group": "C02",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C02.json",
+      "bank_sha256": "125c7dc11328d21f646bac87fa76d36bdd9ad0220eba4ac92644381f23ac7365",
+      "n": 1000
+    },
+    {
+      "id": "3d__C03__opus",
+      "domain": "3d",
+      "group": "C03",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C03.json",
+      "bank_sha256": "41066231cf6fadb34d1e0755f2d51f92ea1f4fee9c4ae0eaa00314370c7b1d94",
+      "n": 1000
+    },
+    {
+      "id": "3d__C04__opus",
+      "domain": "3d",
+      "group": "C04",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C04.json",
+      "bank_sha256": "3bd82b8f3579d4f2c560382da5f1c38f2abd1fced4239f384a87aa9ba7eeab56",
+      "n": 1000
+    },
+    {
+      "id": "3d__C05__opus",
+      "domain": "3d",
+      "group": "C05",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C05.json",
+      "bank_sha256": "6b9e8ce059d22ab2bf76a96b6c27ee6c8de154fdd4ee5efbaf1970ad39f3e0cf",
+      "n": 1000
+    },
+    {
+      "id": "3d__C06__opus",
+      "domain": "3d",
+      "group": "C06",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C06.json",
+      "bank_sha256": "524fcec6df6f7ae4ce8af8f9a73cf2dd7622381d6f6c0b5a614789f589473a87",
+      "n": 1000
+    },
+    {
+      "id": "3d__C07__opus",
+      "domain": "3d",
+      "group": "C07",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C07.json",
+      "bank_sha256": "0f1de5a96bd45e9c1911a484145a73a2e6ac8ef4cf1b86b70aa6049d515dd538",
+      "n": 1000
+    },
+    {
+      "id": "3d__C08__opus",
+      "domain": "3d",
+      "group": "C08",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C08.json",
+      "bank_sha256": "895720c13bf934e26b9db457b4f4b1930522dc3ef58a007b3aac44a9f3846c33",
+      "n": 1000
+    },
+    {
+      "id": "3d__C09__opus",
+      "domain": "3d",
+      "group": "C09",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C09.json",
+      "bank_sha256": "e58b47de6e959ebecc2e1d9b7cffce54e70c03bcfcba93c140cb9d696477b5a2",
+      "n": 1000
+    },
+    {
+      "id": "3d__C10__opus",
+      "domain": "3d",
+      "group": "C10",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C10.json",
+      "bank_sha256": "9dc46555e8f6c63d554c210ad0d4cef20154dbbd629e17413ec5cae6504cf7b1",
+      "n": 1000
+    },
+    {
+      "id": "3d__C11__opus",
+      "domain": "3d",
+      "group": "C11",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C11.json",
+      "bank_sha256": "6780f040bc8a492d9e03c2ab617ba081ff46e696778ae625af54a0caec1c7f55",
+      "n": 1000
+    },
+    {
+      "id": "3d__C12__opus",
+      "domain": "3d",
+      "group": "C12",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C12.json",
+      "bank_sha256": "14a7e165ecbfa71e6a0e73e3fa0757cd5ce152b1820aa96cea7fee2d33d1978f",
+      "n": 1000
+    },
+    {
+      "id": "3d__C13__opus",
+      "domain": "3d",
+      "group": "C13",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C13.json",
+      "bank_sha256": "53ad47c181c156e37002544315a250eb84fdc7870cb9f9fe949b5ee4c71e293a",
+      "n": 1000
+    },
+    {
+      "id": "3d__C14__opus",
+      "domain": "3d",
+      "group": "C14",
+      "method": "opus",
+      "bank": "testsets/banks/3d/C14.json",
+      "bank_sha256": "3b23e0ec1b41ec0de7fbac42c8a3f8123512a5c30db05eb925f5e353bbd5d656",
+      "n": 1000
+    },
+    {
+      "id": "3d__noise_N1__opus",
+      "domain": "3d",
+      "group": "noise_N1",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N1"
+    },
+    {
+      "id": "3d__noise_N1__nn",
+      "domain": "3d",
+      "group": "noise_N1",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N1"
+    },
+    {
+      "id": "3d__noise_N1__pure",
+      "domain": "3d",
+      "group": "noise_N1",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N1"
+    },
+    {
+      "id": "3d__noise_N1__pn_residual",
+      "domain": "3d",
+      "group": "noise_N1",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N1"
+    },
+    {
+      "id": "3d__noise_N2__opus",
+      "domain": "3d",
+      "group": "noise_N2",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N2"
+    },
+    {
+      "id": "3d__noise_N2__nn",
+      "domain": "3d",
+      "group": "noise_N2",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N2"
+    },
+    {
+      "id": "3d__noise_N2__pure",
+      "domain": "3d",
+      "group": "noise_N2",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N2"
+    },
+    {
+      "id": "3d__noise_N2__pn_residual",
+      "domain": "3d",
+      "group": "noise_N2",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N2"
+    },
+    {
+      "id": "3d__noise_N3__opus",
+      "domain": "3d",
+      "group": "noise_N3",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N3"
+    },
+    {
+      "id": "3d__noise_N3__nn",
+      "domain": "3d",
+      "group": "noise_N3",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N3"
+    },
+    {
+      "id": "3d__noise_N3__pure",
+      "domain": "3d",
+      "group": "noise_N3",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N3"
+    },
+    {
+      "id": "3d__noise_N3__pn_residual",
+      "domain": "3d",
+      "group": "noise_N3",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 500,
+      "noise": "N3"
+    },
+    {
+      "id": "3d__opponent_O1__opus",
+      "domain": "3d",
+      "group": "opponent_O1",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O1"
+    },
+    {
+      "id": "3d__opponent_O1__nn",
+      "domain": "3d",
+      "group": "opponent_O1",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O1"
+    },
+    {
+      "id": "3d__opponent_O1__pure",
+      "domain": "3d",
+      "group": "opponent_O1",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O1"
+    },
+    {
+      "id": "3d__opponent_O1__pn_residual",
+      "domain": "3d",
+      "group": "opponent_O1",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O1"
+    },
+    {
+      "id": "3d__opponent_O2__opus",
+      "domain": "3d",
+      "group": "opponent_O2",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O2"
+    },
+    {
+      "id": "3d__opponent_O2__nn",
+      "domain": "3d",
+      "group": "opponent_O2",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O2"
+    },
+    {
+      "id": "3d__opponent_O2__pure",
+      "domain": "3d",
+      "group": "opponent_O2",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O2"
+    },
+    {
+      "id": "3d__opponent_O2__pn_residual",
+      "domain": "3d",
+      "group": "opponent_O2",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O2"
+    },
+    {
+      "id": "3d__opponent_O3__opus",
+      "domain": "3d",
+      "group": "opponent_O3",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O3"
+    },
+    {
+      "id": "3d__opponent_O3__nn",
+      "domain": "3d",
+      "group": "opponent_O3",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O3"
+    },
+    {
+      "id": "3d__opponent_O3__pure",
+      "domain": "3d",
+      "group": "opponent_O3",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O3"
+    },
+    {
+      "id": "3d__opponent_O3__pn_residual",
+      "domain": "3d",
+      "group": "opponent_O3",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O3"
+    },
+    {
+      "id": "3d__opponent_O4__opus",
+      "domain": "3d",
+      "group": "opponent_O4",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O4"
+    },
+    {
+      "id": "3d__opponent_O4__nn",
+      "domain": "3d",
+      "group": "opponent_O4",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O4"
+    },
+    {
+      "id": "3d__opponent_O4__pure",
+      "domain": "3d",
+      "group": "opponent_O4",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O4"
+    },
+    {
+      "id": "3d__opponent_O4__pn_residual",
+      "domain": "3d",
+      "group": "opponent_O4",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O4"
+    },
+    {
+      "id": "3d__opponent_O5__opus",
+      "domain": "3d",
+      "group": "opponent_O5",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O5"
+    },
+    {
+      "id": "3d__opponent_O5__nn",
+      "domain": "3d",
+      "group": "opponent_O5",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O5"
+    },
+    {
+      "id": "3d__opponent_O5__pure",
+      "domain": "3d",
+      "group": "opponent_O5",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O5"
+    },
+    {
+      "id": "3d__opponent_O5__pn_residual",
+      "domain": "3d",
+      "group": "opponent_O5",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O5"
+    },
+    {
+      "id": "3d__opponent_O6a__opus",
+      "domain": "3d",
+      "group": "opponent_O6a",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O6a"
+    },
+    {
+      "id": "3d__opponent_O6a__nn",
+      "domain": "3d",
+      "group": "opponent_O6a",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O6a"
+    },
+    {
+      "id": "3d__opponent_O6a__pure",
+      "domain": "3d",
+      "group": "opponent_O6a",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O6a"
+    },
+    {
+      "id": "3d__opponent_O6a__pn_residual",
+      "domain": "3d",
+      "group": "opponent_O6a",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O6a"
+    },
+    {
+      "id": "3d__opponent_O6b__opus",
+      "domain": "3d",
+      "group": "opponent_O6b",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O6b"
+    },
+    {
+      "id": "3d__opponent_O6b__nn",
+      "domain": "3d",
+      "group": "opponent_O6b",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O6b"
+    },
+    {
+      "id": "3d__opponent_O6b__pure",
+      "domain": "3d",
+      "group": "opponent_O6b",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O6b"
+    },
+    {
+      "id": "3d__opponent_O6b__pn_residual",
+      "domain": "3d",
+      "group": "opponent_O6b",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "O6b"
+    },
+    {
+      "id": "3d__opponent_PN1__opus",
+      "domain": "3d",
+      "group": "opponent_PN1",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN1"
+    },
+    {
+      "id": "3d__opponent_PN1__nn",
+      "domain": "3d",
+      "group": "opponent_PN1",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN1"
+    },
+    {
+      "id": "3d__opponent_PN1__pure",
+      "domain": "3d",
+      "group": "opponent_PN1",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN1"
+    },
+    {
+      "id": "3d__opponent_PN1__pn_residual",
+      "domain": "3d",
+      "group": "opponent_PN1",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN1"
+    },
+    {
+      "id": "3d__opponent_PN2__opus",
+      "domain": "3d",
+      "group": "opponent_PN2",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN2"
+    },
+    {
+      "id": "3d__opponent_PN2__nn",
+      "domain": "3d",
+      "group": "opponent_PN2",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN2"
+    },
+    {
+      "id": "3d__opponent_PN2__pure",
+      "domain": "3d",
+      "group": "opponent_PN2",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN2"
+    },
+    {
+      "id": "3d__opponent_PN2__pn_residual",
+      "domain": "3d",
+      "group": "opponent_PN2",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN2"
+    },
+    {
+      "id": "3d__opponent_PN4_PP__opus",
+      "domain": "3d",
+      "group": "opponent_PN4_PP",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN4_PP"
+    },
+    {
+      "id": "3d__opponent_PN4_PP__nn",
+      "domain": "3d",
+      "group": "opponent_PN4_PP",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN4_PP"
+    },
+    {
+      "id": "3d__opponent_PN4_PP__pure",
+      "domain": "3d",
+      "group": "opponent_PN4_PP",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN4_PP"
+    },
+    {
+      "id": "3d__opponent_PN4_PP__pn_residual",
+      "domain": "3d",
+      "group": "opponent_PN4_PP",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN4_PP"
+    },
+    {
+      "id": "3d__opponent_PP_PN4__opus",
+      "domain": "3d",
+      "group": "opponent_PP_PN4",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PP_PN4"
+    },
+    {
+      "id": "3d__opponent_PP_PN4__nn",
+      "domain": "3d",
+      "group": "opponent_PP_PN4",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PP_PN4"
+    },
+    {
+      "id": "3d__opponent_PP_PN4__pure",
+      "domain": "3d",
+      "group": "opponent_PP_PN4",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PP_PN4"
+    },
+    {
+      "id": "3d__opponent_PP_PN4__pn_residual",
+      "domain": "3d",
+      "group": "opponent_PP_PN4",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PP_PN4"
+    },
+    {
+      "id": "3d__opponent_PN5_PP__opus",
+      "domain": "3d",
+      "group": "opponent_PN5_PP",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN5_PP"
+    },
+    {
+      "id": "3d__opponent_PN5_PP__nn",
+      "domain": "3d",
+      "group": "opponent_PN5_PP",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN5_PP"
+    },
+    {
+      "id": "3d__opponent_PN5_PP__pure",
+      "domain": "3d",
+      "group": "opponent_PN5_PP",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN5_PP"
+    },
+    {
+      "id": "3d__opponent_PN5_PP__pn_residual",
+      "domain": "3d",
+      "group": "opponent_PN5_PP",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PN5_PP"
+    },
+    {
+      "id": "3d__opponent_PP_PN5__opus",
+      "domain": "3d",
+      "group": "opponent_PP_PN5",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PP_PN5"
+    },
+    {
+      "id": "3d__opponent_PP_PN5__nn",
+      "domain": "3d",
+      "group": "opponent_PP_PN5",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PP_PN5"
+    },
+    {
+      "id": "3d__opponent_PP_PN5__pure",
+      "domain": "3d",
+      "group": "opponent_PP_PN5",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PP_PN5"
+    },
+    {
+      "id": "3d__opponent_PP_PN5__pn_residual",
+      "domain": "3d",
+      "group": "opponent_PP_PN5",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 1000,
+      "opponent": "PP_PN5"
+    },
+    {
+      "id": "3d__joint_APN_N2__opus",
+      "domain": "3d",
+      "group": "joint_APN_N2",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 250,
+      "opponent": "O5",
+      "noise": "N2"
+    },
+    {
+      "id": "3d__joint_APN_N2__nn",
+      "domain": "3d",
+      "group": "joint_APN_N2",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 250,
+      "opponent": "O5",
+      "noise": "N2"
+    },
+    {
+      "id": "3d__joint_APN_N2__pure",
+      "domain": "3d",
+      "group": "joint_APN_N2",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 250,
+      "opponent": "O5",
+      "noise": "N2"
+    },
+    {
+      "id": "3d__joint_APN_N2__pn_residual",
+      "domain": "3d",
+      "group": "joint_APN_N2",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_3d.json",
+      "bank_sha256": "6e56795a919b38cb42a6ee8f6efad6192475b233b88acdffe7f956a35b1c9934",
+      "n": 250,
+      "opponent": "O5",
+      "noise": "N2"
+    },
+    {
+      "id": "aero__common_hard__opus",
+      "domain": "aero",
+      "group": "common_hard",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "detailed": true
+    },
+    {
+      "id": "aero__common_hard_hold__opus_hold",
+      "domain": "aero",
+      "group": "common_hard_hold",
+      "method": "opus_hold",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000
+    },
+    {
+      "id": "aero__common_medium__opus",
+      "domain": "aero",
+      "group": "common_medium",
+      "method": "opus",
+      "bank": "banks/common_medium_aero.json",
+      "bank_sha256": "b677688630e0605bd2ba2876419c224384c89e60eb5a0607bf4725b9598596fb",
+      "n": 1000
+    },
+    {
+      "id": "aero__independent_hard__opus",
+      "domain": "aero",
+      "group": "independent_hard",
+      "method": "opus",
+      "bank": "runtime/banks/independent_hard_aero.json",
+      "bank_sha256": "72aaf30afd2e2e1a7a0c244019a177a4314c22d43236c6a6178b2f6a204276e3",
+      "n": 1000
+    },
+    {
+      "id": "aero__independent_hard__nn",
+      "domain": "aero",
+      "group": "independent_hard",
+      "method": "nn",
+      "bank": "runtime/banks/independent_hard_aero.json",
+      "bank_sha256": "72aaf30afd2e2e1a7a0c244019a177a4314c22d43236c6a6178b2f6a204276e3",
+      "n": 1000
+    },
+    {
+      "id": "aero__independent_hard__pure",
+      "domain": "aero",
+      "group": "independent_hard",
+      "method": "pure",
+      "bank": "runtime/banks/independent_hard_aero.json",
+      "bank_sha256": "72aaf30afd2e2e1a7a0c244019a177a4314c22d43236c6a6178b2f6a204276e3",
+      "n": 1000
+    },
+    {
+      "id": "aero__independent_hard__pn_residual",
+      "domain": "aero",
+      "group": "independent_hard",
+      "method": "pn_residual",
+      "bank": "runtime/banks/independent_hard_aero.json",
+      "bank_sha256": "72aaf30afd2e2e1a7a0c244019a177a4314c22d43236c6a6178b2f6a204276e3",
+      "n": 1000
+    },
+    {
+      "id": "aero__C00__opus",
+      "domain": "aero",
+      "group": "C00",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C00.json",
+      "bank_sha256": "838f3d9f76325af46edbe5df985e052124c14003a5d8c1aec3d2318bad2a7db0",
+      "n": 1000
+    },
+    {
+      "id": "aero__C01__opus",
+      "domain": "aero",
+      "group": "C01",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C01.json",
+      "bank_sha256": "32743c2ff0109236ced9a39b4ed11d444110be2fe65d634e99c86a4a0bd773bb",
+      "n": 1000
+    },
+    {
+      "id": "aero__C02__opus",
+      "domain": "aero",
+      "group": "C02",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C02.json",
+      "bank_sha256": "171567696be0dd648f8c5a4c938cb654c3e200dd67d3e843c3625f00f5a92bbb",
+      "n": 1000
+    },
+    {
+      "id": "aero__C03__opus",
+      "domain": "aero",
+      "group": "C03",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C03.json",
+      "bank_sha256": "7b061c35f4b4bc744ac1790ced6f12f30b6edb5f7c02ca887d911658313955d3",
+      "n": 1000
+    },
+    {
+      "id": "aero__C04__opus",
+      "domain": "aero",
+      "group": "C04",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C04.json",
+      "bank_sha256": "0ccc591cd8224dcb55b87f80ef173bcd5bebbd92803ddeee60033f2fabf6430b",
+      "n": 1000
+    },
+    {
+      "id": "aero__C05__opus",
+      "domain": "aero",
+      "group": "C05",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C05.json",
+      "bank_sha256": "b3f380efacbb9c8d2d3b0178cc8ec09f526197c941ef61a470a2c674d82ea789",
+      "n": 1000
+    },
+    {
+      "id": "aero__C06__opus",
+      "domain": "aero",
+      "group": "C06",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C06.json",
+      "bank_sha256": "b03bf3ab22728fcfe9278387e084ae235c8d93737d16d20c3c77a64153562820",
+      "n": 1000
+    },
+    {
+      "id": "aero__C07__opus",
+      "domain": "aero",
+      "group": "C07",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C07.json",
+      "bank_sha256": "088b58f3eabf901c9c48b095beebef441956105bf2275ab7b25c74e591903943",
+      "n": 1000
+    },
+    {
+      "id": "aero__C08__opus",
+      "domain": "aero",
+      "group": "C08",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C08.json",
+      "bank_sha256": "0785a941068444d2ec596ce625cb2a6647e292ceed64d049101a010c094c7fd0",
+      "n": 1000
+    },
+    {
+      "id": "aero__C09__opus",
+      "domain": "aero",
+      "group": "C09",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C09.json",
+      "bank_sha256": "89132678750e1e54521e0027f749b64c3ea3c0f682a5d8c620a3e9676699de0a",
+      "n": 1000
+    },
+    {
+      "id": "aero__C10__opus",
+      "domain": "aero",
+      "group": "C10",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C10.json",
+      "bank_sha256": "9df047a6681becfe3b89e37c9b6f4249a232f1ff0c267af4c0dee8482f1e2acd",
+      "n": 1000
+    },
+    {
+      "id": "aero__C11__opus",
+      "domain": "aero",
+      "group": "C11",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C11.json",
+      "bank_sha256": "0719abe63ac2ce9ce00cd24bc852c2334381da7c8c170c810d04e87fca61ea0f",
+      "n": 1000
+    },
+    {
+      "id": "aero__C12__opus",
+      "domain": "aero",
+      "group": "C12",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C12.json",
+      "bank_sha256": "3d973306c3e340df14965cfbd2c297f67d32216de084c8190d0321afb11b2613",
+      "n": 1000
+    },
+    {
+      "id": "aero__C13__opus",
+      "domain": "aero",
+      "group": "C13",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C13.json",
+      "bank_sha256": "1c7a15cb3e182bf0b17ed321d9b33d3fa68a0f6928bdbd4efc20e4d5fab7b85b",
+      "n": 1000
+    },
+    {
+      "id": "aero__C14__opus",
+      "domain": "aero",
+      "group": "C14",
+      "method": "opus",
+      "bank": "testsets/banks/aero/C14.json",
+      "bank_sha256": "d9435d43065badbc0c2db5120b0dcf39067d83e5858fe4443fcf0d3ce769c12b",
+      "n": 1000
+    },
+    {
+      "id": "aero__noise_N1__opus",
+      "domain": "aero",
+      "group": "noise_N1",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N1"
+    },
+    {
+      "id": "aero__noise_N1__nn",
+      "domain": "aero",
+      "group": "noise_N1",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N1"
+    },
+    {
+      "id": "aero__noise_N1__pure",
+      "domain": "aero",
+      "group": "noise_N1",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N1"
+    },
+    {
+      "id": "aero__noise_N1__pn_residual",
+      "domain": "aero",
+      "group": "noise_N1",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N1"
+    },
+    {
+      "id": "aero__noise_N2__opus",
+      "domain": "aero",
+      "group": "noise_N2",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N2"
+    },
+    {
+      "id": "aero__noise_N2__nn",
+      "domain": "aero",
+      "group": "noise_N2",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N2"
+    },
+    {
+      "id": "aero__noise_N2__pure",
+      "domain": "aero",
+      "group": "noise_N2",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N2"
+    },
+    {
+      "id": "aero__noise_N2__pn_residual",
+      "domain": "aero",
+      "group": "noise_N2",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N2"
+    },
+    {
+      "id": "aero__noise_N3__opus",
+      "domain": "aero",
+      "group": "noise_N3",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N3"
+    },
+    {
+      "id": "aero__noise_N3__nn",
+      "domain": "aero",
+      "group": "noise_N3",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N3"
+    },
+    {
+      "id": "aero__noise_N3__pure",
+      "domain": "aero",
+      "group": "noise_N3",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N3"
+    },
+    {
+      "id": "aero__noise_N3__pn_residual",
+      "domain": "aero",
+      "group": "noise_N3",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 500,
+      "noise": "N3"
+    },
+    {
+      "id": "aero__opponent_O1__opus",
+      "domain": "aero",
+      "group": "opponent_O1",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O1"
+    },
+    {
+      "id": "aero__opponent_O1__nn",
+      "domain": "aero",
+      "group": "opponent_O1",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O1"
+    },
+    {
+      "id": "aero__opponent_O1__pure",
+      "domain": "aero",
+      "group": "opponent_O1",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O1"
+    },
+    {
+      "id": "aero__opponent_O1__pn_residual",
+      "domain": "aero",
+      "group": "opponent_O1",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O1"
+    },
+    {
+      "id": "aero__opponent_O2__opus",
+      "domain": "aero",
+      "group": "opponent_O2",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O2"
+    },
+    {
+      "id": "aero__opponent_O2__nn",
+      "domain": "aero",
+      "group": "opponent_O2",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O2"
+    },
+    {
+      "id": "aero__opponent_O2__pure",
+      "domain": "aero",
+      "group": "opponent_O2",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O2"
+    },
+    {
+      "id": "aero__opponent_O2__pn_residual",
+      "domain": "aero",
+      "group": "opponent_O2",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O2"
+    },
+    {
+      "id": "aero__opponent_O3__opus",
+      "domain": "aero",
+      "group": "opponent_O3",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O3"
+    },
+    {
+      "id": "aero__opponent_O3__nn",
+      "domain": "aero",
+      "group": "opponent_O3",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O3"
+    },
+    {
+      "id": "aero__opponent_O3__pure",
+      "domain": "aero",
+      "group": "opponent_O3",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O3"
+    },
+    {
+      "id": "aero__opponent_O3__pn_residual",
+      "domain": "aero",
+      "group": "opponent_O3",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O3"
+    },
+    {
+      "id": "aero__opponent_O4__opus",
+      "domain": "aero",
+      "group": "opponent_O4",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O4"
+    },
+    {
+      "id": "aero__opponent_O4__nn",
+      "domain": "aero",
+      "group": "opponent_O4",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O4"
+    },
+    {
+      "id": "aero__opponent_O4__pure",
+      "domain": "aero",
+      "group": "opponent_O4",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O4"
+    },
+    {
+      "id": "aero__opponent_O4__pn_residual",
+      "domain": "aero",
+      "group": "opponent_O4",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O4"
+    },
+    {
+      "id": "aero__opponent_O5__opus",
+      "domain": "aero",
+      "group": "opponent_O5",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O5"
+    },
+    {
+      "id": "aero__opponent_O5__nn",
+      "domain": "aero",
+      "group": "opponent_O5",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O5"
+    },
+    {
+      "id": "aero__opponent_O5__pure",
+      "domain": "aero",
+      "group": "opponent_O5",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O5"
+    },
+    {
+      "id": "aero__opponent_O5__pn_residual",
+      "domain": "aero",
+      "group": "opponent_O5",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O5"
+    },
+    {
+      "id": "aero__opponent_O6a__opus",
+      "domain": "aero",
+      "group": "opponent_O6a",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O6a"
+    },
+    {
+      "id": "aero__opponent_O6a__nn",
+      "domain": "aero",
+      "group": "opponent_O6a",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O6a"
+    },
+    {
+      "id": "aero__opponent_O6a__pure",
+      "domain": "aero",
+      "group": "opponent_O6a",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O6a"
+    },
+    {
+      "id": "aero__opponent_O6a__pn_residual",
+      "domain": "aero",
+      "group": "opponent_O6a",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O6a"
+    },
+    {
+      "id": "aero__opponent_O6b__opus",
+      "domain": "aero",
+      "group": "opponent_O6b",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O6b"
+    },
+    {
+      "id": "aero__opponent_O6b__nn",
+      "domain": "aero",
+      "group": "opponent_O6b",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O6b"
+    },
+    {
+      "id": "aero__opponent_O6b__pure",
+      "domain": "aero",
+      "group": "opponent_O6b",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O6b"
+    },
+    {
+      "id": "aero__opponent_O6b__pn_residual",
+      "domain": "aero",
+      "group": "opponent_O6b",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "O6b"
+    },
+    {
+      "id": "aero__opponent_PN1__opus",
+      "domain": "aero",
+      "group": "opponent_PN1",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN1"
+    },
+    {
+      "id": "aero__opponent_PN1__nn",
+      "domain": "aero",
+      "group": "opponent_PN1",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN1"
+    },
+    {
+      "id": "aero__opponent_PN1__pure",
+      "domain": "aero",
+      "group": "opponent_PN1",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN1"
+    },
+    {
+      "id": "aero__opponent_PN1__pn_residual",
+      "domain": "aero",
+      "group": "opponent_PN1",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN1"
+    },
+    {
+      "id": "aero__opponent_PN2__opus",
+      "domain": "aero",
+      "group": "opponent_PN2",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN2"
+    },
+    {
+      "id": "aero__opponent_PN2__nn",
+      "domain": "aero",
+      "group": "opponent_PN2",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN2"
+    },
+    {
+      "id": "aero__opponent_PN2__pure",
+      "domain": "aero",
+      "group": "opponent_PN2",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN2"
+    },
+    {
+      "id": "aero__opponent_PN2__pn_residual",
+      "domain": "aero",
+      "group": "opponent_PN2",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN2"
+    },
+    {
+      "id": "aero__opponent_PN4_PP__opus",
+      "domain": "aero",
+      "group": "opponent_PN4_PP",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN4_PP"
+    },
+    {
+      "id": "aero__opponent_PN4_PP__nn",
+      "domain": "aero",
+      "group": "opponent_PN4_PP",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN4_PP"
+    },
+    {
+      "id": "aero__opponent_PN4_PP__pure",
+      "domain": "aero",
+      "group": "opponent_PN4_PP",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN4_PP"
+    },
+    {
+      "id": "aero__opponent_PN4_PP__pn_residual",
+      "domain": "aero",
+      "group": "opponent_PN4_PP",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN4_PP"
+    },
+    {
+      "id": "aero__opponent_PP_PN4__opus",
+      "domain": "aero",
+      "group": "opponent_PP_PN4",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PP_PN4"
+    },
+    {
+      "id": "aero__opponent_PP_PN4__nn",
+      "domain": "aero",
+      "group": "opponent_PP_PN4",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PP_PN4"
+    },
+    {
+      "id": "aero__opponent_PP_PN4__pure",
+      "domain": "aero",
+      "group": "opponent_PP_PN4",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PP_PN4"
+    },
+    {
+      "id": "aero__opponent_PP_PN4__pn_residual",
+      "domain": "aero",
+      "group": "opponent_PP_PN4",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PP_PN4"
+    },
+    {
+      "id": "aero__opponent_PN5_PP__opus",
+      "domain": "aero",
+      "group": "opponent_PN5_PP",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN5_PP"
+    },
+    {
+      "id": "aero__opponent_PN5_PP__nn",
+      "domain": "aero",
+      "group": "opponent_PN5_PP",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN5_PP"
+    },
+    {
+      "id": "aero__opponent_PN5_PP__pure",
+      "domain": "aero",
+      "group": "opponent_PN5_PP",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN5_PP"
+    },
+    {
+      "id": "aero__opponent_PN5_PP__pn_residual",
+      "domain": "aero",
+      "group": "opponent_PN5_PP",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PN5_PP"
+    },
+    {
+      "id": "aero__opponent_PP_PN5__opus",
+      "domain": "aero",
+      "group": "opponent_PP_PN5",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PP_PN5"
+    },
+    {
+      "id": "aero__opponent_PP_PN5__nn",
+      "domain": "aero",
+      "group": "opponent_PP_PN5",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PP_PN5"
+    },
+    {
+      "id": "aero__opponent_PP_PN5__pure",
+      "domain": "aero",
+      "group": "opponent_PP_PN5",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PP_PN5"
+    },
+    {
+      "id": "aero__opponent_PP_PN5__pn_residual",
+      "domain": "aero",
+      "group": "opponent_PP_PN5",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 1000,
+      "opponent": "PP_PN5"
+    },
+    {
+      "id": "aero__joint_APN_N2__opus",
+      "domain": "aero",
+      "group": "joint_APN_N2",
+      "method": "opus",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 250,
+      "opponent": "O5",
+      "noise": "N2"
+    },
+    {
+      "id": "aero__joint_APN_N2__nn",
+      "domain": "aero",
+      "group": "joint_APN_N2",
+      "method": "nn",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 250,
+      "opponent": "O5",
+      "noise": "N2"
+    },
+    {
+      "id": "aero__joint_APN_N2__pure",
+      "domain": "aero",
+      "group": "joint_APN_N2",
+      "method": "pure",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 250,
+      "opponent": "O5",
+      "noise": "N2"
+    },
+    {
+      "id": "aero__joint_APN_N2__pn_residual",
+      "domain": "aero",
+      "group": "joint_APN_N2",
+      "method": "pn_residual",
+      "bank": "runtime/banks/common_hard_aero.json",
+      "bank_sha256": "ead4c291274b17116a9f1f3026f1ae092912308c983de755b3b0f4dffecf129d",
+      "n": 250,
+      "opponent": "O5",
+      "noise": "N2"
+    }
+  ],
+  "reused_groups": [
+    {
+      "domain": "3d",
+      "group": "C15",
+      "reuse_group": "common_hard",
+      "reason": "Exact bank SHA-256 equality, same frozen policy/expert/environment/H5"
+    },
+    {
+      "domain": "3d",
+      "group": "noise_N0",
+      "reuse_group": "common_hard",
+      "n": 500,
+      "reference": "existing_hard/historical_common_reference.json"
+    },
+    {
+      "domain": "3d",
+      "group": "joint_PN3_N0",
+      "reuse_group": "common_hard",
+      "n": 250
+    },
+    {
+      "domain": "3d",
+      "group": "joint_PN3_N2",
+      "reuse_group": "noise_N2",
+      "n": 250
+    },
+    {
+      "domain": "3d",
+      "group": "joint_APN_N0",
+      "reuse_group": "opponent_O5",
+      "n": 250
+    },
+    {
+      "domain": "aero",
+      "group": "C15",
+      "reuse_group": "common_hard",
+      "reason": "Exact bank SHA-256 equality, same frozen policy/expert/environment/H5"
+    },
+    {
+      "domain": "aero",
+      "group": "noise_N0",
+      "reuse_group": "common_hard",
+      "n": 500,
+      "reference": "existing_hard/historical_common_reference.json"
+    },
+    {
+      "domain": "aero",
+      "group": "joint_PN3_N0",
+      "reuse_group": "common_hard",
+      "n": 250
+    },
+    {
+      "domain": "aero",
+      "group": "joint_PN3_N2",
+      "reuse_group": "noise_N2",
+      "n": 250
+    },
+    {
+      "domain": "aero",
+      "group": "joint_APN_N0",
+      "reuse_group": "opponent_O5",
+      "n": 250
+    }
+  ],
+  "new_episodes": 162000,
+  "notes": [
+    "All newly evaluated perturbation/reference rows use the pinned current CommonHard bank; do not relabel these as exact historical perturbation batches without bank identity.",
+    "The original RF16/RF256 tables remain historical; current Opus rows come only from this campaign or hash-matched existing Opus records.",
+    "No test fitting or tuning. All expert weights and normalizers frozen. H5, selected complete actions recomputed every physical step.",
+    "Noise is shared measured observation for both expert NNs and gate; analytic PN uses true simulation state.",
+    "Training ablations that do not contain RULE require no retraining. The new LLM process/model ablations already exist in strict_medium, separate from old rule construction."
+  ],
+  "pending_separate_backend": [
+    "Aero historical unified guard requires its exact adapter before substitution; do not mix original/guard rows.",
+    "MuJoCo V14 needs explicit feature-layout and expert-binding validation; archived RF16 is not Opus.",
+    "Board timing requires board execution; server timing cannot replace board hardware measurements.",
+    "Historical CART path deletions/shallow RF comparisons remain historical algorithms; do not fabricate a 20-path identity for the new 4/7-split Opus trees."
+  ]
+}

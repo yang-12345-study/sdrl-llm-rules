@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "rules": [
+    {
+      "rule_id": "M5_claude__3d",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 3,
+      "input_sha256": "2d739c3ff992b63203ef55667eb546ae7b19da96d043febbdad4479dba3fc3bd",
+      "policy_sha256": "8221398b366b5783a29d86820ffa940b5bcfdb6db6674feb5abe50a504c98801"
+    },
+    {
+      "rule_id": "M5_claude__aero",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 7,
+      "input_sha256": "420cb0ccde1e1b6c58cea50434c62482ac06c6fd95957fc6d34c74e369c89924",
+      "policy_sha256": "eb36cd3806adaee84e67d5e836baae5de25695b39483c9b5eb2e7e3637b461ba"
+    },
+    {
+      "rule_id": "M5_fable_5__3d",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 2,
+      "input_sha256": "2d739c3ff992b63203ef55667eb546ae7b19da96d043febbdad4479dba3fc3bd",
+      "policy_sha256": "f91ce275e7c5632eb16b758cc0cf949cc10702916ff60ad4c21bb722bb326117"
+    },
+    {
+      "rule_id": "M5_fable_5__aero",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 6,
+      "input_sha256": "420cb0ccde1e1b6c58cea50434c62482ac06c6fd95957fc6d34c74e369c89924",
+      "policy_sha256": "7ba0cfca8d20c423ed575f5efd95e5ac2d24dc6351da0681e7ea3be72f343781"
+    },
+    {
+      "rule_id": "M5_fable_5_2__3d",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 7,
+      "input_sha256": "2d739c3ff992b63203ef55667eb546ae7b19da96d043febbdad4479dba3fc3bd",
+      "policy_sha256": "d08dbfa5773d8c208b2793e747841f9f7700443395e84609c56582ffb65f4238"
+    },
+    {
+      "rule_id": "M5_fable_5_2__aero",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 5,
+      "input_sha256": "420cb0ccde1e1b6c58cea50434c62482ac06c6fd95957fc6d34c74e369c89924",
+      "policy_sha256": "1379b9f5f915bdaf24de6e410e925de58b7fb18306df0a1c21ea06a0e020aa61"
+    },
+    {
+      "rule_id": "M5_gpt_6_1__3d",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 4,
+      "input_sha256": "2d739c3ff992b63203ef55667eb546ae7b19da96d043febbdad4479dba3fc3bd",
+      "policy_sha256": "28daff95566994691af3a68e8b1901133cc25511c756bdf201572080ee14a846"
+    },
+    {
+      "rule_id": "M5_gpt_6_1__aero",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 12,
+      "input_sha256": "420cb0ccde1e1b6c58cea50434c62482ac06c6fd95957fc6d34c74e369c89924",
+      "policy_sha256": "9e44eb8be8964d4b7e783dbefb7b7ef40e9fc94fb1d578fba2cac7da2fdd40ed"
+    },
+    {
+      "rule_id": "M5_gpt_6__3d",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 4,
+      "input_sha256": "2d739c3ff992b63203ef55667eb546ae7b19da96d043febbdad4479dba3fc3bd",
+      "policy_sha256": "1d07e833a428400bbae59b98ca663633344b2a350fcd60e0d279e5d848c9bea1"
+    },
+    {
+      "rule_id": "M5_gpt_6__aero",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 9,
+      "input_sha256": "420cb0ccde1e1b6c58cea50434c62482ac06c6fd95957fc6d34c74e369c89924",
+      "policy_sha256": "17d07ac036365581edf0ce9b0e0a374267c2aec942cb67f720b025a9d69fa255"
+    },
+    {
+      "rule_id": "M5_gpt_5_6__3d",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 3,
+      "input_sha256": "2d739c3ff992b63203ef55667eb546ae7b19da96d043febbdad4479dba3fc3bd",
+      "policy_sha256": "dc6a2041b400fa4ac93fa1bc188fcb64ac8079fc25bde4ecff4e250e1e74a323"
+    },
+    {
+      "rule_id": "M5_gpt_5_6__aero",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 4,
+      "input_sha256": "420cb0ccde1e1b6c58cea50434c62482ac06c6fd95957fc6d34c74e369c89924",
+      "policy_sha256": "334db9c7f947d1b0fc583364b7ce8fbc3c6e46600a9f53e8ac10f4a95461f438"
+    },
+    {
+      "rule_id": "M5_deepseek__3d",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 4,
+      "input_sha256": "2d739c3ff992b63203ef55667eb546ae7b19da96d043febbdad4479dba3fc3bd",
+      "policy_sha256": "98cc4531798245e20c23c598dd4451209623493b7dedc9d94b235830a4f33e1f"
+    },
+    {
+      "rule_id": "M5_deepseek__aero",
+      "cases": 1024,
+      "matched": 1024,
+      "features": 6,
+      "input_sha256": "420cb0ccde1e1b6c58cea50434c62482ac06c6fd95957fc6d34c74e369c89924",
+      "policy_sha256": "0cafa52ced1983190b074e6ee72a67ea29b12c2aa89a993ebd0980750138b233"
+    }
+  ]
+}

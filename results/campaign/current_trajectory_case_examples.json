@@ -1,0 +1,22 @@
+[
+  {
+    "domain": "3d",
+    "selection": "smallest case_id in each category for illustration only; not model/checkpoint selection",
+    "opus_only_success_n": 101,
+    "nn_only_success_n": 67,
+    "opus_rescue_example": 2,
+    "opus_loss_example": 11,
+    "traces_root": "trajectory_evaluation/shards/",
+    "trace_interval_physical_steps": 5
+  },
+  {
+    "domain": "aero",
+    "selection": "smallest case_id in each category for illustration only; not model/checkpoint selection",
+    "opus_only_success_n": 58,
+    "nn_only_success_n": 43,
+    "opus_rescue_example": 38,
+    "opus_loss_example": 7,
+    "traces_root": "trajectory_evaluation/shards/",
+    "trace_interval_physical_steps": 5
+  }
+]

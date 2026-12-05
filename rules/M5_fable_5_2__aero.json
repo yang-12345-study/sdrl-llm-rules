@@ -1,0 +1,57 @@
+{
+  "id": "M5_fable_5_2__aero",
+  "model": "Claude Fable 5.2",
+  "run_id": "M5_fable_5_2",
+  "domain": "aero",
+  "selected_tag": "aero_r0_k8",
+  "source_frozen": "D:\\多阶段攻防全部工作\\LLM规则v2_模仿CPS-NN_20261130\\llm_runs\\M5_fable_5_2\\frozen.json",
+  "source_frozen_sha256": "c5424a9a57044a306bb02a5ae95e6598398374eec43195fb07e2f0cec2f8af1a",
+  "policy_sha256": "1379b9f5f915bdaf24de6e410e925de58b7fb18306df0a1c21ea06a0e020aa61",
+  "policy": {
+    "kind": "tree",
+    "root": {
+      "feature": "max_pursuer_closing",
+      "op": ">",
+      "threshold": 0.0,
+      "then": {
+        "feature": "delta_u0",
+        "op": ">",
+        "threshold": 0.6,
+        "then": {
+          "leaf": 1
+        },
+        "else": {
+          "leaf": 0
+        }
+      },
+      "else": {
+        "feature": "pure_u0",
+        "op": "<=",
+        "threshold": -0.6,
+        "then": {
+          "leaf": 1
+        },
+        "else": {
+          "feature": "pure_u1",
+          "op": "<=",
+          "threshold": -0.5,
+          "then": {
+            "leaf": 1
+          },
+          "else": {
+            "feature": "min_pursuer_distance",
+            "op": ">",
+            "threshold": 0.2,
+            "then": {
+              "leaf": 1
+            },
+            "else": {
+              "leaf": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "current_sdrl_rule": false
+}

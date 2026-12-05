@@ -1,0 +1,8 @@
+{
+  "complete_groups": 180,
+  "planned_groups": 180,
+  "all_complete": true,
+  "source_policy": "Claude Opus 5.5 M5_claude frozen.json",
+  "raw_files_retained": true,
+  "historical_rows_not_overwritten": true
+}

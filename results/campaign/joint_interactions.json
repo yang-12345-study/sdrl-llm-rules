@@ -1,0 +1,82 @@
+[
+  {
+    "domain": "3d",
+    "method": "opus",
+    "n_each": 250,
+    "PN3_N0_percent": 72.39999999999999,
+    "PN3_N2_percent": 64.4,
+    "APN_N0_percent": 49.2,
+    "APN_N2_percent": 46.400000000000006,
+    "noise_opponent_interaction_pp": 5.199999999999989
+  },
+  {
+    "domain": "3d",
+    "method": "nn",
+    "n_each": 250,
+    "PN3_N0_percent": 66.0,
+    "PN3_N2_percent": 66.8,
+    "APN_N0_percent": 51.6,
+    "APN_N2_percent": 51.2,
+    "noise_opponent_interaction_pp": -1.1999999999999957
+  },
+  {
+    "domain": "3d",
+    "method": "pure",
+    "n_each": 250,
+    "PN3_N0_percent": 48.8,
+    "PN3_N2_percent": 49.2,
+    "APN_N0_percent": 40.8,
+    "APN_N2_percent": 41.6,
+    "noise_opponent_interaction_pp": 0.3999999999999986
+  },
+  {
+    "domain": "3d",
+    "method": "pn_residual",
+    "n_each": 250,
+    "PN3_N0_percent": 46.0,
+    "PN3_N2_percent": 48.8,
+    "APN_N0_percent": 26.0,
+    "APN_N2_percent": 22.400000000000002,
+    "noise_opponent_interaction_pp": -6.399999999999995
+  },
+  {
+    "domain": "aero",
+    "method": "opus",
+    "n_each": 250,
+    "PN3_N0_percent": 89.60000000000001,
+    "PN3_N2_percent": 90.0,
+    "APN_N0_percent": 65.60000000000001,
+    "APN_N2_percent": 62.0,
+    "noise_opponent_interaction_pp": -4.0
+  },
+  {
+    "domain": "aero",
+    "method": "nn",
+    "n_each": 250,
+    "PN3_N0_percent": 88.0,
+    "PN3_N2_percent": 90.0,
+    "APN_N0_percent": 64.8,
+    "APN_N2_percent": 62.8,
+    "noise_opponent_interaction_pp": -4.0
+  },
+  {
+    "domain": "aero",
+    "method": "pure",
+    "n_each": 250,
+    "PN3_N0_percent": 64.8,
+    "PN3_N2_percent": 63.2,
+    "APN_N0_percent": 52.800000000000004,
+    "APN_N2_percent": 51.6,
+    "noise_opponent_interaction_pp": 0.3999999999999915
+  },
+  {
+    "domain": "aero",
+    "method": "pn_residual",
+    "n_each": 250,
+    "PN3_N0_percent": 76.4,
+    "PN3_N2_percent": 77.60000000000001,
+    "APN_N0_percent": 54.400000000000006,
+    "APN_N2_percent": 54.800000000000004,
+    "noise_opponent_interaction_pp": -0.8000000000000043
+  }
+]

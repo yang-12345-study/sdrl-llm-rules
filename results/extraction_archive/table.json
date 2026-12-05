@@ -1,0 +1,1184 @@
+[
+ {
+  "run": "M5_claude",
+  "domain": "3d",
+  "tag": "3d_r3_k0",
+  "devM": 132,
+  "confM": 136,
+  "complexity": {
+   "splits": 4,
+   "leaves": 5
+  },
+  "features": 3,
+  "hard": 67.0,
+  "rule_only": 101,
+  "nn_only": 67,
+  "switches": 13.2,
+  "tok_in_M": 35.0,
+  "tok_out_k": 398
+ },
+ {
+  "run": "M5_claude",
+  "domain": "aero",
+  "tag": "aero_r1_k1",
+  "devM": 150,
+  "confM": 149,
+  "complexity": {
+   "splits": 7,
+   "leaves": 8
+  },
+  "features": 4,
+  "hard": 91.2,
+  "rule_only": 58,
+  "nn_only": 43,
+  "switches": 13.9,
+  "tok_in_M": 35.0,
+  "tok_out_k": 398
+ },
+ {
+  "run": "M5_deepseek",
+  "domain": "3d",
+  "tag": "3d_r0_k8",
+  "devM": 126,
+  "confM": 135,
+  "complexity": {
+   "splits": 4,
+   "leaves": 5
+  },
+  "features": 2,
+  "hard": 61.8,
+  "rule_only": 69,
+  "nn_only": 87,
+  "switches": 17.5,
+  "tok_in_M": 89.4,
+  "tok_out_k": 2272
+ },
+ {
+  "run": "M5_deepseek",
+  "domain": "aero",
+  "tag": "aero_r2_k1",
+  "devM": 150,
+  "confM": 150,
+  "complexity": {
+   "rules": 5,
+   "conditions": 10
+  },
+  "features": 2,
+  "hard": 80.7,
+  "rule_only": 31,
+  "nn_only": 121,
+  "switches": 33.5,
+  "tok_in_M": 89.4,
+  "tok_out_k": 2272
+ },
+ {
+  "run": "M5_fable_5",
+  "domain": "3d",
+  "tag": "3d_r2_k1",
+  "devM": 133,
+  "confM": 128,
+  "complexity": {
+   "splits": 3,
+   "leaves": 4
+  },
+  "features": 2,
+  "hard": 65.8,
+  "rule_only": 98,
+  "nn_only": 76,
+  "switches": 16.3,
+  "tok_in_M": 34.6,
+  "tok_out_k": 709
+ },
+ {
+  "run": "M5_fable_5",
+  "domain": "aero",
+  "tag": "aero_r0_k6",
+  "devM": 150,
+  "confM": 150,
+  "complexity": {
+   "splits": 6,
+   "leaves": 7
+  },
+  "features": 1,
+  "hard": 88.4,
+  "rule_only": 52,
+  "nn_only": 65,
+  "switches": 16.1,
+  "tok_in_M": 34.6,
+  "tok_out_k": 709
+ },
+ {
+  "run": "M5_fable_5_2",
+  "domain": "3d",
+  "tag": "3d_r3_k9",
+  "devM": 128,
+  "confM": 135,
+  "complexity": {
+   "splits": 9,
+   "leaves": 10
+  },
+  "features": 7,
+  "hard": 59.0,
+  "rule_only": 56,
+  "nn_only": 102,
+  "switches": 22.4,
+  "tok_in_M": 85.2,
+  "tok_out_k": 1159
+ },
+ {
+  "run": "M5_fable_5_2",
+  "domain": "aero",
+  "tag": "aero_r0_k8",
+  "devM": 150,
+  "confM": 148,
+  "complexity": {
+   "splits": 5,
+   "leaves": 6
+  },
+  "features": 0,
+  "hard": 84.2,
+  "rule_only": 56,
+  "nn_only": 111,
+  "switches": 14.6,
+  "tok_in_M": 85.2,
+  "tok_out_k": 1159
+ },
+ {
+  "run": "M5_glm",
+  "domain": "3d",
+  "tag": "3d_r2_k9",
+  "devM": 122,
+  "confM": 131,
+  "complexity": {
+   "rules": 6,
+   "conditions": 13
+  },
+  "features": 3,
+  "hard": 55.9,
+  "rule_only": 60,
+  "nn_only": 137,
+  "switches": 28.7,
+  "tok_in_M": 32.9,
+  "tok_out_k": 328
+ },
+ {
+  "run": "M5_glm",
+  "domain": "aero",
+  "tag": "aero_r1_k0",
+  "devM": 150,
+  "confM": 148,
+  "complexity": {
+   "rules": 4,
+   "conditions": 4
+  },
+  "features": 3,
+  "hard": 82.6,
+  "rule_only": 40,
+  "nn_only": 111,
+  "switches": 28.4,
+  "tok_in_M": 32.9,
+  "tok_out_k": 328
+ },
+ {
+  "run": "M5_gpt_5_6",
+  "domain": "3d",
+  "tag": "3d_r3_k8",
+  "devM": 129,
+  "confM": 136,
+  "complexity": {
+   "rules": 3,
+   "conditions": 5
+  },
+  "features": 3,
+  "hard": 63.2,
+  "rule_only": 90,
+  "nn_only": 94,
+  "switches": 15.3,
+  "tok_in_M": 42.6,
+  "tok_out_k": 439
+ },
+ {
+  "run": "M5_gpt_5_6",
+  "domain": "aero",
+  "tag": "aero_r1_k4",
+  "devM": 150,
+  "confM": 148,
+  "complexity": {
+   "splits": 5,
+   "leaves": 6
+  },
+  "features": 3,
+  "hard": 84.0,
+  "rule_only": 40,
+  "nn_only": 97,
+  "switches": 46.7,
+  "tok_in_M": 42.6,
+  "tok_out_k": 439
+ },
+ {
+  "run": "M5_gpt_6",
+  "domain": "3d",
+  "tag": "3d_r1_k10",
+  "devM": 139,
+  "confM": 135,
+  "complexity": {
+   "rules": 2,
+   "conditions": 5
+  },
+  "features": 1,
+  "hard": 61.8,
+  "rule_only": 73,
+  "nn_only": 91,
+  "switches": 16.6,
+  "tok_in_M": 25.9,
+  "tok_out_k": 342
+ },
+ {
+  "run": "M5_gpt_6",
+  "domain": "aero",
+  "tag": "aero_r2_k0",
+  "devM": 150,
+  "confM": 148,
+  "complexity": {
+   "splits": 17,
+   "leaves": 18
+  },
+  "features": 4,
+  "hard": 87.9,
+  "rule_only": 54,
+  "nn_only": 72,
+  "switches": 19.7,
+  "tok_in_M": 25.9,
+  "tok_out_k": 342
+ },
+ {
+  "run": "M5_gpt_6_1",
+  "domain": "3d",
+  "tag": "3d_r2_k7",
+  "devM": 128,
+  "confM": 135,
+  "complexity": {
+   "splits": 4,
+   "leaves": 5
+  },
+  "features": 3,
+  "hard": 64.0,
+  "rule_only": 84,
+  "nn_only": 80,
+  "switches": 20.3,
+  "tok_in_M": 48.3,
+  "tok_out_k": 521
+ },
+ {
+  "run": "M5_gpt_6_1",
+  "domain": "aero",
+  "tag": "aero_r0_k10",
+  "devM": 150,
+  "confM": 147,
+  "complexity": {
+   "rules": 7,
+   "conditions": 22
+  },
+  "features": 7,
+  "hard": 87.9,
+  "rule_only": 51,
+  "nn_only": 69,
+  "switches": 5.6,
+  "tok_in_M": 48.3,
+  "tok_out_k": 521
+ },
+ {
+  "run": "M5_grok_4_5",
+  "domain": "3d",
+  "tag": "3d_r1_k3",
+  "devM": 130,
+  "confM": 128,
+  "complexity": {
+   "rules": 4,
+   "conditions": 8
+  },
+  "features": 3,
+  "hard": 61.4,
+  "rule_only": 75,
+  "nn_only": 97,
+  "switches": 18.6,
+  "tok_in_M": 62.5,
+  "tok_out_k": 265
+ },
+ {
+  "run": "M5_grok_4_5",
+  "domain": "aero",
+  "tag": "aero_r1_k11",
+  "devM": 150,
+  "confM": 146,
+  "complexity": {
+   "rules": 4,
+   "conditions": 7
+  },
+  "features": 4,
+  "hard": 74.2,
+  "rule_only": 32,
+  "nn_only": 187,
+  "switches": 32.7,
+  "tok_in_M": 62.5,
+  "tok_out_k": 265
+ },
+ {
+  "run": "AB5_no_confirm",
+  "domain": "3d",
+  "tag": "3d_r2_k0",
+  "devM": 133,
+  "confM": null,
+  "complexity": {
+   "splits": 2,
+   "leaves": 3
+  },
+  "features": 2,
+  "hard": 61.7,
+  "rule_only": 79,
+  "nn_only": 98,
+  "switches": 14.9,
+  "tok_in_M": 9.4,
+  "tok_out_k": 125
+ },
+ {
+  "run": "AB5_no_critical",
+  "domain": "3d",
+  "tag": "3d_r2_k0",
+  "devM": 133,
+  "confM": 140,
+  "complexity": {
+   "rules": 7,
+   "conditions": 12
+  },
+  "features": 7,
+  "hard": 64.9,
+  "rule_only": 95,
+  "nn_only": 82,
+  "switches": 17.1,
+  "tok_in_M": 9.3,
+  "tok_out_k": 183
+ },
+ {
+  "run": "AB5_no_dagger",
+  "domain": "3d",
+  "tag": "3d_r0_k4",
+  "devM": 127,
+  "confM": 133,
+  "complexity": {
+   "splits": 3,
+   "leaves": 4
+  },
+  "features": 2,
+  "hard": 58.7,
+  "rule_only": 82,
+  "nn_only": 131,
+  "switches": 10.2,
+  "tok_in_M": 5.5,
+  "tok_out_k": 109
+ },
+ {
+  "run": "AB5_no_feature_tools",
+  "domain": "3d",
+  "tag": "3d_r0_k3",
+  "devM": 121,
+  "confM": 117,
+  "complexity": {
+   "rules": 6,
+   "conditions": 7
+  },
+  "features": 0,
+  "hard": 49.6,
+  "rule_only": 37,
+  "nn_only": 177,
+  "switches": 11.1,
+  "tok_in_M": 4.3,
+  "tok_out_k": 83
+ },
+ {
+  "run": "AB5_no_field_notes",
+  "domain": "3d",
+  "tag": "3d_r2_k10",
+  "devM": 134,
+  "confM": 132,
+  "complexity": {
+   "rules": 7,
+   "conditions": 11
+  },
+  "features": 4,
+  "hard": 63.3,
+  "rule_only": 91,
+  "nn_only": 94,
+  "switches": 11.0,
+  "tok_in_M": 17.3,
+  "tok_out_k": 203
+ },
+ {
+  "run": "AB5_no_focus",
+  "domain": "3d",
+  "tag": "3d_r1_k11",
+  "devM": 134,
+  "confM": 138,
+  "complexity": {
+   "rules": 7,
+   "conditions": 13
+  },
+  "features": 7,
+  "hard": 66.1,
+  "rule_only": 99,
+  "nn_only": 74,
+  "switches": 15.8,
+  "tok_in_M": 15.4,
+  "tok_out_k": 224
+ },
+ {
+  "run": "AB5_no_history",
+  "domain": "3d",
+  "tag": "3d_r2_k1",
+  "devM": 131,
+  "confM": 139,
+  "complexity": {
+   "splits": 4,
+   "leaves": 5
+  },
+  "features": 4,
+  "hard": 65.5,
+  "rule_only": 89,
+  "nn_only": 70,
+  "switches": 17.1,
+  "tok_in_M": 10.5,
+  "tok_out_k": 172
+ },
+ {
+  "run": "AB5_no_offline_eval",
+  "domain": "3d",
+  "tag": "3d_r2_k4",
+  "devM": 136,
+  "confM": 141,
+  "complexity": {
+   "splits": 4,
+   "leaves": 5
+  },
+  "features": 4,
+  "hard": 69.0,
+  "rule_only": 110,
+  "nn_only": 56,
+  "switches": 13.4,
+  "tok_in_M": 5.3,
+  "tok_out_k": 88
+ },
+ {
+  "run": "AB5_no_physics_brief",
+  "domain": "3d",
+  "tag": "3d_r1_k0",
+  "devM": 130,
+  "confM": 134,
+  "complexity": {
+   "splits": 2,
+   "leaves": 3
+  },
+  "features": 1,
+  "hard": 65.1,
+  "rule_only": 105,
+  "nn_only": 90,
+  "switches": 14.7,
+  "tok_in_M": 6.3,
+  "tok_out_k": 121
+ },
+ {
+  "run": "AB5_no_program_tool",
+  "domain": "3d",
+  "tag": "3d_r2_k3",
+  "devM": 129,
+  "confM": 126,
+  "complexity": {
+   "rules": 10,
+   "conditions": 19
+  },
+  "features": 10,
+  "hard": 60.9,
+  "rule_only": 85,
+  "nn_only": 112,
+  "switches": 10.8,
+  "tok_in_M": 13.0,
+  "tok_out_k": 222
+ },
+ {
+  "run": "AB5_no_snippets",
+  "domain": "3d",
+  "tag": "3d_r2_k11",
+  "devM": 134,
+  "confM": 143,
+  "complexity": {
+   "rules": 6,
+   "conditions": 13
+  },
+  "features": 6,
+  "hard": 65.1,
+  "rule_only": 88,
+  "nn_only": 73,
+  "switches": 15.2,
+  "tok_in_M": 15.3,
+  "tok_out_k": 217
+ },
+ {
+  "run": "AB5_no_subset_stats",
+  "domain": "3d",
+  "tag": "3d_r2_k4",
+  "devM": 133,
+  "confM": 139,
+  "complexity": {
+   "rules": 6,
+   "conditions": 7
+  },
+  "features": 5,
+  "hard": 63.2,
+  "rule_only": 75,
+  "nn_only": 79,
+  "switches": 16.4,
+  "tok_in_M": 5.1,
+  "tok_out_k": 120
+ },
+ {
+  "run": "AB5_no_teacher_stats",
+  "domain": "3d",
+  "tag": "3d_r2_k4",
+  "devM": 132,
+  "confM": 139,
+  "complexity": {
+   "splits": 3,
+   "leaves": 4
+  },
+  "features": 3,
+  "hard": 68.6,
+  "rule_only": 109,
+  "nn_only": 59,
+  "switches": 43.0,
+  "tok_in_M": 1.3,
+  "tok_out_k": 73
+ },
+ {
+  "run": "AB5_no_threshold_scan",
+  "domain": "3d",
+  "tag": "3d_r2_k4",
+  "devM": 133,
+  "confM": 136,
+  "complexity": {
+   "rules": 7,
+   "conditions": 15
+  },
+  "features": 9,
+  "hard": 63.6,
+  "rule_only": 79,
+  "nn_only": 79,
+  "switches": 18.9,
+  "tok_in_M": 14.3,
+  "tok_out_k": 198
+ },
+ {
+  "run": "AB5_single_worker",
+  "domain": "3d",
+  "tag": "3d_r0_k1",
+  "devM": 131,
+  "confM": 133,
+  "complexity": {
+   "rules": 7,
+   "conditions": 10
+  },
+  "features": 5,
+  "hard": 63.2,
+  "rule_only": 93,
+  "nn_only": 97,
+  "switches": 12.2,
+  "tok_in_M": 1.5,
+  "tok_out_k": 51
+ },
+ {
+  "run": "ABC_no_confirm",
+  "domain": "3d",
+  "tag": "3d_r1_k0",
+  "devM": 129,
+  "confM": null,
+  "complexity": {
+   "splits": 9,
+   "leaves": 10
+  },
+  "features": 5,
+  "hard": 59.5,
+  "rule_only": 65,
+  "nn_only": 106,
+  "switches": 9.9,
+  "tok_in_M": 26.2,
+  "tok_out_k": 365
+ },
+ {
+  "run": "ABC_no_confirm",
+  "domain": "aero",
+  "tag": "aero_r1_k1",
+  "devM": 150,
+  "confM": null,
+  "complexity": {
+   "splits": 6,
+   "leaves": 7
+  },
+  "features": 2,
+  "hard": 86.3,
+  "rule_only": 49,
+  "nn_only": 83,
+  "switches": 18.1,
+  "tok_in_M": 26.2,
+  "tok_out_k": 365
+ },
+ {
+  "run": "ABC_no_critical",
+  "domain": "3d",
+  "tag": "3d_r2_k1",
+  "devM": 130,
+  "confM": 134,
+  "complexity": {
+   "rules": 4,
+   "conditions": 11
+  },
+  "features": 5,
+  "hard": 62.5,
+  "rule_only": 91,
+  "nn_only": 102,
+  "switches": 12.1,
+  "tok_in_M": 25.4,
+  "tok_out_k": 337
+ },
+ {
+  "run": "ABC_no_critical",
+  "domain": "aero",
+  "tag": "aero_r0_k10",
+  "devM": 149,
+  "confM": 147,
+  "complexity": {
+   "splits": 4,
+   "leaves": 5
+  },
+  "features": 0,
+  "hard": 86.8,
+  "rule_only": 57,
+  "nn_only": 86,
+  "switches": 13.2,
+  "tok_in_M": 25.4,
+  "tok_out_k": 337
+ },
+ {
+  "run": "ABC_no_dagger",
+  "domain": "3d",
+  "tag": "3d_r1_k0",
+  "devM": 126,
+  "confM": 128,
+  "complexity": {
+   "splits": 7,
+   "leaves": 8
+  },
+  "features": 4,
+  "hard": 59.9,
+  "rule_only": 77,
+  "nn_only": 114,
+  "switches": 11.8,
+  "tok_in_M": 41.3,
+  "tok_out_k": 459
+ },
+ {
+  "run": "ABC_no_dagger",
+  "domain": "aero",
+  "tag": "aero_r1_k2",
+  "devM": 149,
+  "confM": 148,
+  "complexity": {
+   "rules": 8,
+   "conditions": 9
+  },
+  "features": 1,
+  "hard": 88.7,
+  "rule_only": 53,
+  "nn_only": 63,
+  "switches": 9.8,
+  "tok_in_M": 41.3,
+  "tok_out_k": 459
+ },
+ {
+  "run": "ABC_no_feature_tools",
+  "domain": "3d",
+  "tag": "3d_r2_k2",
+  "devM": 123,
+  "confM": 122,
+  "complexity": {
+   "rules": 7,
+   "conditions": 16
+  },
+  "features": 0,
+  "hard": 55.5,
+  "rule_only": 50,
+  "nn_only": 131,
+  "switches": 15.0,
+  "tok_in_M": 14.6,
+  "tok_out_k": 260
+ },
+ {
+  "run": "ABC_no_feature_tools",
+  "domain": "aero",
+  "tag": "aero_r1_k1",
+  "devM": 150,
+  "confM": 149,
+  "complexity": {
+   "rules": 5,
+   "conditions": 12
+  },
+  "features": 0,
+  "hard": 87.9,
+  "rule_only": 50,
+  "nn_only": 68,
+  "switches": 19.0,
+  "tok_in_M": 14.6,
+  "tok_out_k": 260
+ },
+ {
+  "run": "ABC_no_field_notes",
+  "domain": "3d",
+  "tag": "3d_r0_k1",
+  "devM": 132,
+  "confM": 133,
+  "complexity": {
+   "splits": 3,
+   "leaves": 4
+  },
+  "features": 1,
+  "hard": 66.5,
+  "rule_only": 98,
+  "nn_only": 69,
+  "switches": 10.7,
+  "tok_in_M": 25.0,
+  "tok_out_k": 334
+ },
+ {
+  "run": "ABC_no_field_notes",
+  "domain": "aero",
+  "tag": "aero_r1_k0",
+  "devM": 150,
+  "confM": 146,
+  "complexity": {
+   "splits": 8,
+   "leaves": 9
+  },
+  "features": 3,
+  "hard": 88.0,
+  "rule_only": 56,
+  "nn_only": 73,
+  "switches": 10.9,
+  "tok_in_M": 25.0,
+  "tok_out_k": 334
+ },
+ {
+  "run": "ABC_no_focus",
+  "domain": "3d",
+  "tag": "3d_r1_k0",
+  "devM": 127,
+  "confM": 129,
+  "complexity": {
+   "splits": 5,
+   "leaves": 6
+  },
+  "features": 3,
+  "hard": 59.0,
+  "rule_only": 67,
+  "nn_only": 113,
+  "switches": 10.8,
+  "tok_in_M": 22.2,
+  "tok_out_k": 280
+ },
+ {
+  "run": "ABC_no_focus",
+  "domain": "aero",
+  "tag": "aero_r1_k7",
+  "devM": 150,
+  "confM": 148,
+  "complexity": {
+   "splits": 6,
+   "leaves": 7
+  },
+  "features": 1,
+  "hard": 86.6,
+  "rule_only": 51,
+  "nn_only": 82,
+  "switches": 15.5,
+  "tok_in_M": 22.2,
+  "tok_out_k": 280
+ },
+ {
+  "run": "ABC_no_history",
+  "domain": "3d",
+  "tag": "3d_r0_k0",
+  "devM": 125,
+  "confM": 124,
+  "complexity": {
+   "splits": 7,
+   "leaves": 8
+  },
+  "features": 4,
+  "hard": 56.7,
+  "rule_only": 68,
+  "nn_only": 137,
+  "switches": 10.6,
+  "tok_in_M": 25.3,
+  "tok_out_k": 393
+ },
+ {
+  "run": "ABC_no_history",
+  "domain": "aero",
+  "tag": "aero_r0_k1",
+  "devM": 150,
+  "confM": 147,
+  "complexity": {
+   "splits": 8,
+   "leaves": 9
+  },
+  "features": 3,
+  "hard": 87.1,
+  "rule_only": 54,
+  "nn_only": 80,
+  "switches": 14.2,
+  "tok_in_M": 25.3,
+  "tok_out_k": 393
+ },
+ {
+  "run": "ABC_no_offline_eval",
+  "domain": "3d",
+  "tag": "3d_r1_k1",
+  "devM": 121,
+  "confM": 125,
+  "complexity": {
+   "splits": 5,
+   "leaves": 6
+  },
+  "features": 3,
+  "hard": 53.8,
+  "rule_only": 46,
+  "nn_only": 144,
+  "switches": 24.7,
+  "tok_in_M": 21.4,
+  "tok_out_k": 303
+ },
+ {
+  "run": "ABC_no_offline_eval",
+  "domain": "aero",
+  "tag": "aero_r1_k1",
+  "devM": 150,
+  "confM": 148,
+  "complexity": {
+   "splits": 7,
+   "leaves": 8
+  },
+  "features": 1,
+  "hard": 88.9,
+  "rule_only": 52,
+  "nn_only": 60,
+  "switches": 19.1,
+  "tok_in_M": 21.4,
+  "tok_out_k": 303
+ },
+ {
+  "run": "ABC_no_physics_brief",
+  "domain": "3d",
+  "tag": "3d_r1_k7",
+  "devM": 135,
+  "confM": 133,
+  "complexity": {
+   "splits": 3,
+   "leaves": 4
+  },
+  "features": 1,
+  "hard": 60.2,
+  "rule_only": 69,
+  "nn_only": 103,
+  "switches": 15.7,
+  "tok_in_M": 21.2,
+  "tok_out_k": 308
+ },
+ {
+  "run": "ABC_no_physics_brief",
+  "domain": "aero",
+  "tag": "aero_r1_k0",
+  "devM": 150,
+  "confM": 147,
+  "complexity": {
+   "splits": 6,
+   "leaves": 7
+  },
+  "features": 2,
+  "hard": 85.3,
+  "rule_only": 51,
+  "nn_only": 95,
+  "switches": 12.5,
+  "tok_in_M": 21.2,
+  "tok_out_k": 308
+ },
+ {
+  "run": "ABC_no_program_tool",
+  "domain": "3d",
+  "tag": "3d_r2_k2",
+  "devM": 125,
+  "confM": 133,
+  "complexity": {
+   "rules": 6,
+   "conditions": 15
+  },
+  "features": 6,
+  "hard": 59.0,
+  "rule_only": 80,
+  "nn_only": 126,
+  "switches": 14.9,
+  "tok_in_M": 31.6,
+  "tok_out_k": 519
+ },
+ {
+  "run": "ABC_no_program_tool",
+  "domain": "aero",
+  "tag": "aero_r1_k10",
+  "devM": 150,
+  "confM": 146,
+  "complexity": {
+   "rules": 9,
+   "conditions": 16
+  },
+  "features": 7,
+  "hard": 91.4,
+  "rule_only": 57,
+  "nn_only": 40,
+  "switches": 21.8,
+  "tok_in_M": 31.6,
+  "tok_out_k": 519
+ },
+ {
+  "run": "ABC_no_snippets",
+  "domain": "3d",
+  "tag": "3d_r1_k5",
+  "devM": 130,
+  "confM": 132,
+  "complexity": {
+   "rules": 7,
+   "conditions": 11
+  },
+  "features": 6,
+  "hard": 61.0,
+  "rule_only": 78,
+  "nn_only": 104,
+  "switches": 17.0,
+  "tok_in_M": 22.8,
+  "tok_out_k": 332
+ },
+ {
+  "run": "ABC_no_snippets",
+  "domain": "aero",
+  "tag": "aero_r0_k11",
+  "devM": 148,
+  "confM": 149,
+  "complexity": {
+   "splits": 4,
+   "leaves": 5
+  },
+  "features": 0,
+  "hard": 88.5,
+  "rule_only": 60,
+  "nn_only": 72,
+  "switches": 10.0,
+  "tok_in_M": 22.8,
+  "tok_out_k": 332
+ },
+ {
+  "run": "ABC_no_subset_stats",
+  "domain": "3d",
+  "tag": "3d_r0_k7",
+  "devM": 128,
+  "confM": 126,
+  "complexity": {
+   "splits": 5,
+   "leaves": 6
+  },
+  "features": 3,
+  "hard": 52.6,
+  "rule_only": 60,
+  "nn_only": 170,
+  "switches": 10.1,
+  "tok_in_M": 32.1,
+  "tok_out_k": 487
+ },
+ {
+  "run": "ABC_no_subset_stats",
+  "domain": "aero",
+  "tag": "aero_r0_k8",
+  "devM": 150,
+  "confM": 149,
+  "complexity": {
+   "splits": 7,
+   "leaves": 8
+  },
+  "features": 2,
+  "hard": 86.2,
+  "rule_only": 53,
+  "nn_only": 88,
+  "switches": 9.1,
+  "tok_in_M": 32.1,
+  "tok_out_k": 487
+ },
+ {
+  "run": "ABC_no_teacher_stats",
+  "domain": "3d",
+  "tag": "3d_r1_k8",
+  "devM": 133,
+  "confM": 138,
+  "complexity": {
+   "splits": 5,
+   "leaves": 6
+  },
+  "features": 5,
+  "hard": 65.3,
+  "rule_only": 80,
+  "nn_only": 63,
+  "switches": 17.9,
+  "tok_in_M": 11.8,
+  "tok_out_k": 217
+ },
+ {
+  "run": "ABC_no_teacher_stats",
+  "domain": "aero",
+  "tag": "aero_r0_k2",
+  "devM": 150,
+  "confM": 148,
+  "complexity": {
+   "splits": 3,
+   "leaves": 4
+  },
+  "features": 3,
+  "hard": 80.5,
+  "rule_only": 37,
+  "nn_only": 129,
+  "switches": 55.6,
+  "tok_in_M": 11.8,
+  "tok_out_k": 217
+ },
+ {
+  "run": "ABC_no_threshold_scan",
+  "domain": "3d",
+  "tag": "3d_r1_k4",
+  "devM": 133,
+  "confM": 133,
+  "complexity": {
+   "rules": 7,
+   "conditions": 11
+  },
+  "features": 6,
+  "hard": 63.5,
+  "rule_only": 86,
+  "nn_only": 87,
+  "switches": 20.8,
+  "tok_in_M": 23.2,
+  "tok_out_k": 307
+ },
+ {
+  "run": "ABC_no_threshold_scan",
+  "domain": "aero",
+  "tag": "aero_r1_k10",
+  "devM": 149,
+  "confM": 148,
+  "complexity": {
+   "rules": 4,
+   "conditions": 13
+  },
+  "features": 1,
+  "hard": 88.5,
+  "rule_only": 51,
+  "nn_only": 63,
+  "switches": 14.8,
+  "tok_in_M": 23.2,
+  "tok_out_k": 307
+ },
+ {
+  "run": "ABC_single_worker",
+  "domain": "3d",
+  "tag": "3d_r1_k2",
+  "devM": 128,
+  "confM": 129,
+  "complexity": {
+   "rules": 4,
+   "conditions": 6
+  },
+  "features": 3,
+  "hard": 60.4,
+  "rule_only": 64,
+  "nn_only": 96,
+  "switches": 18.0,
+  "tok_in_M": 5.6,
+  "tok_out_k": 89
+ },
+ {
+  "run": "ABC_single_worker",
+  "domain": "aero",
+  "tag": "aero_r2_k0",
+  "devM": 149,
+  "confM": 147,
+  "complexity": {
+   "rules": 10,
+   "conditions": 15
+  },
+  "features": 1,
+  "hard": 88.5,
+  "rule_only": 49,
+  "nn_only": 61,
+  "switches": 15.3,
+  "tok_in_M": 5.6,
+  "tok_out_k": 89
+ },
+ {
+  "run": "FULL_gpt_6_1_1round",
+  "domain": "3d",
+  "hard": 56.6,
+  "rule_only": 68,
+  "nn_only": 138,
+  "switches": 6.8
+ },
+ {
+  "run": "FULL_gpt_6_1_3rounds",
+  "domain": "3d",
+  "hard": 64.0,
+  "rule_only": 84,
+  "nn_only": 80,
+  "switches": 20.3
+ },
+ {
+  "run": "FULL_claude_1round",
+  "domain": "3d",
+  "hard": 66.6,
+  "rule_only": 105,
+  "nn_only": 75,
+  "switches": 13.6
+ },
+ {
+  "run": "FULL_claude_3rounds",
+  "domain": "3d",
+  "hard": 66.5,
+  "rule_only": 99,
+  "nn_only": 70,
+  "switches": 13.3
+ },
+ {
+  "run": "FULL_claude_1round",
+  "domain": "aero",
+  "hard": 87.1,
+  "rule_only": 51,
+  "nn_only": 77,
+  "switches": 14.4
+ },
+ {
+  "run": "FULL_claude_3rounds",
+  "domain": "aero",
+  "hard": 91.2,
+  "rule_only": 58,
+  "nn_only": 43,
+  "switches": 13.9
+ }
+]

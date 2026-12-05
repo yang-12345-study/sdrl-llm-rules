@@ -1,0 +1,258 @@
+[
+  {
+    "id": "aero__guard_O0__opus",
+    "method": "opus",
+    "opponent": "O0",
+    "n": 1000,
+    "success": 912,
+    "success_percent": 91.2
+  },
+  {
+    "id": "aero__guard_O0__nn",
+    "method": "nn",
+    "opponent": "O0",
+    "n": 1000,
+    "success": 888,
+    "success_percent": 88.8
+  },
+  {
+    "id": "aero__guard_O0__pure",
+    "method": "pure",
+    "opponent": "O0",
+    "n": 1000,
+    "success": 690,
+    "success_percent": 69.0
+  },
+  {
+    "id": "aero__guard_O0__pn_residual",
+    "method": "pn_residual",
+    "opponent": "O0",
+    "n": 1000,
+    "success": 752,
+    "success_percent": 75.2
+  },
+  {
+    "id": "aero__guard_O1__opus",
+    "method": "opus",
+    "opponent": "O1",
+    "n": 1000,
+    "success": 447,
+    "success_percent": 44.7
+  },
+  {
+    "id": "aero__guard_O1__nn",
+    "method": "nn",
+    "opponent": "O1",
+    "n": 1000,
+    "success": 467,
+    "success_percent": 46.7
+  },
+  {
+    "id": "aero__guard_O1__pure",
+    "method": "pure",
+    "opponent": "O1",
+    "n": 1000,
+    "success": 345,
+    "success_percent": 34.5
+  },
+  {
+    "id": "aero__guard_O1__pn_residual",
+    "method": "pn_residual",
+    "opponent": "O1",
+    "n": 1000,
+    "success": 320,
+    "success_percent": 32.0
+  },
+  {
+    "id": "aero__guard_O2__opus",
+    "method": "opus",
+    "opponent": "O2",
+    "n": 1000,
+    "success": 194,
+    "success_percent": 19.4
+  },
+  {
+    "id": "aero__guard_O2__nn",
+    "method": "nn",
+    "opponent": "O2",
+    "n": 1000,
+    "success": 208,
+    "success_percent": 20.8
+  },
+  {
+    "id": "aero__guard_O2__pure",
+    "method": "pure",
+    "opponent": "O2",
+    "n": 1000,
+    "success": 165,
+    "success_percent": 16.5
+  },
+  {
+    "id": "aero__guard_O2__pn_residual",
+    "method": "pn_residual",
+    "opponent": "O2",
+    "n": 1000,
+    "success": 135,
+    "success_percent": 13.5
+  },
+  {
+    "id": "aero__guard_O3__opus",
+    "method": "opus",
+    "opponent": "O3",
+    "n": 1000,
+    "success": 999,
+    "success_percent": 99.9
+  },
+  {
+    "id": "aero__guard_O3__nn",
+    "method": "nn",
+    "opponent": "O3",
+    "n": 1000,
+    "success": 998,
+    "success_percent": 99.8
+  },
+  {
+    "id": "aero__guard_O3__pure",
+    "method": "pure",
+    "opponent": "O3",
+    "n": 1000,
+    "success": 1000,
+    "success_percent": 100.0
+  },
+  {
+    "id": "aero__guard_O3__pn_residual",
+    "method": "pn_residual",
+    "opponent": "O3",
+    "n": 1000,
+    "success": 995,
+    "success_percent": 99.5
+  },
+  {
+    "id": "aero__guard_O4__opus",
+    "method": "opus",
+    "opponent": "O4",
+    "n": 1000,
+    "success": 981,
+    "success_percent": 98.1
+  },
+  {
+    "id": "aero__guard_O4__nn",
+    "method": "nn",
+    "opponent": "O4",
+    "n": 1000,
+    "success": 947,
+    "success_percent": 94.7
+  },
+  {
+    "id": "aero__guard_O4__pure",
+    "method": "pure",
+    "opponent": "O4",
+    "n": 1000,
+    "success": 951,
+    "success_percent": 95.1
+  },
+  {
+    "id": "aero__guard_O4__pn_residual",
+    "method": "pn_residual",
+    "opponent": "O4",
+    "n": 1000,
+    "success": 946,
+    "success_percent": 94.6
+  },
+  {
+    "id": "aero__guard_O5__opus",
+    "method": "opus",
+    "opponent": "O5",
+    "n": 1000,
+    "success": 677,
+    "success_percent": 67.7
+  },
+  {
+    "id": "aero__guard_O5__nn",
+    "method": "nn",
+    "opponent": "O5",
+    "n": 1000,
+    "success": 678,
+    "success_percent": 67.8
+  },
+  {
+    "id": "aero__guard_O5__pure",
+    "method": "pure",
+    "opponent": "O5",
+    "n": 1000,
+    "success": 572,
+    "success_percent": 57.2
+  },
+  {
+    "id": "aero__guard_O5__pn_residual",
+    "method": "pn_residual",
+    "opponent": "O5",
+    "n": 1000,
+    "success": 550,
+    "success_percent": 55.0
+  },
+  {
+    "id": "aero__guard_O6a__opus",
+    "method": "opus",
+    "opponent": "O6a",
+    "n": 1000,
+    "success": 852,
+    "success_percent": 85.2
+  },
+  {
+    "id": "aero__guard_O6a__nn",
+    "method": "nn",
+    "opponent": "O6a",
+    "n": 1000,
+    "success": 838,
+    "success_percent": 83.8
+  },
+  {
+    "id": "aero__guard_O6a__pure",
+    "method": "pure",
+    "opponent": "O6a",
+    "n": 1000,
+    "success": 736,
+    "success_percent": 73.6
+  },
+  {
+    "id": "aero__guard_O6a__pn_residual",
+    "method": "pn_residual",
+    "opponent": "O6a",
+    "n": 1000,
+    "success": 664,
+    "success_percent": 66.4
+  },
+  {
+    "id": "aero__guard_O6b__opus",
+    "method": "opus",
+    "opponent": "O6b",
+    "n": 1000,
+    "success": 965,
+    "success_percent": 96.5
+  },
+  {
+    "id": "aero__guard_O6b__nn",
+    "method": "nn",
+    "opponent": "O6b",
+    "n": 1000,
+    "success": 953,
+    "success_percent": 95.3
+  },
+  {
+    "id": "aero__guard_O6b__pure",
+    "method": "pure",
+    "opponent": "O6b",
+    "n": 1000,
+    "success": 954,
+    "success_percent": 95.4
+  },
+  {
+    "id": "aero__guard_O6b__pn_residual",
+    "method": "pn_residual",
+    "opponent": "O6b",
+    "n": 1000,
+    "success": 830,
+    "success_percent": 83.0
+  }
+]

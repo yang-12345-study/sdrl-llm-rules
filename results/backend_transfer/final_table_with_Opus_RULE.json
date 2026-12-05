@@ -1,0 +1,281 @@
+{
+  "metric": "Hard success percent",
+  "3d": {
+    "cases": "V14 confirm split, Hard, 2000 paired",
+    "medium_checkpoint_steps": 48005120,
+    "medium_pure": 48.8,
+    "medium_residual": 51.1,
+    "sdrl_nn": 67.0,
+    "sdrl_rule": 34.65,
+    "paired_vs_medium_pure": {
+      "nn": {
+        "sdrl_percent": 67.0,
+        "diff_pp": 18.2,
+        "ci95": [
+          15.4,
+          21.0
+        ],
+        "sdrl_only": 627,
+        "base_only": 263,
+        "mcnemar_p": 5.100831355554494e-35
+      },
+      "rule": {
+        "sdrl_percent": 34.65,
+        "n": 2000,
+        "diff_pp": -14.149999999999999,
+        "ci95": [
+          -16.85,
+          -11.3
+        ],
+        "sdrl_only": 289,
+        "base_only": 572,
+        "mcnemar_exact_p": 3.0450263997174624e-22,
+        "direct_initial_hash_matches": 2000,
+        "mean_arrival_time_difference_s_common_success": 5.258415841584158
+      }
+    },
+    "paired_vs_medium_residual": {
+      "nn": {
+        "sdrl_percent": 67.0,
+        "diff_pp": 15.8,
+        "ci95": [
+          13.1,
+          18.6
+        ],
+        "sdrl_only": 589,
+        "base_only": 272,
+        "mcnemar_p": 1.2132229033712978e-27
+      },
+      "rule": {
+        "sdrl_percent": 34.65,
+        "n": 2000,
+        "diff_pp": -16.5,
+        "ci95": [
+          -19.3,
+          -13.65
+        ],
+        "sdrl_only": 252,
+        "base_only": 582,
+        "mcnemar_exact_p": 7.568234541966493e-31,
+        "direct_initial_hash_matches": 2000,
+        "mean_arrival_time_difference_s_common_success": 5.246598639455782
+      }
+    },
+    "historical_RF16_sdrl_rule_percent": 69.0,
+    "current_rule_execution": "Zero-shot transfer through physical-feature projection; V14 original31-channel experts unchanged"
+  },
+  "aero": {
+    "cases": "Common Hard1000 (banks/aero_hard.json), Gym env with Gym pursuers",
+    "medium_checkpoint_steps": {
+      "pure": 24002560,
+      "residual": 24018944
+    },
+    "medium_pure": 64.2,
+    "medium_residual": 69.3,
+    "sdrl_nn": 89.0,
+    "sdrl_rule": 90.8,
+    "paired_vs_medium_residual": {
+      "nn": {
+        "diff_pp": 19.7,
+        "ci95": [
+          16.8,
+          22.6
+        ],
+        "sdrl_only": 228,
+        "base_only": 31
+      },
+      "rule": {
+        "n": 1000,
+        "diff_pp": 21.5,
+        "ci95": [
+          18.7,
+          24.3
+        ],
+        "sdrl_only": 233,
+        "base_only": 18,
+        "mcnemar_exact_p": 7.830078709815781e-49,
+        "direct_initial_hash_matches": 1000,
+        "mean_arrival_time_difference_s_common_success": 1.7208888888888887,
+        "mcnemar_holm_p_within_domain_four_references": 2.3490236129447343e-48
+      }
+    },
+    "paired_vs_medium_pure": {
+      "nn": {
+        "diff_pp": 24.8,
+        "ci95": [
+          21.9,
+          27.7
+        ],
+        "sdrl_only": 261,
+        "base_only": 13
+      },
+      "rule": {
+        "n": 1000,
+        "diff_pp": 26.6,
+        "ci95": [
+          23.599999999999998,
+          29.599999999999998
+        ],
+        "sdrl_only": 283,
+        "base_only": 17,
+        "mcnemar_exact_p": 2.3885293403849406e-63,
+        "direct_initial_hash_matches": 1000,
+        "mean_arrival_time_difference_s_common_success": 1.8751200000000003,
+        "mcnemar_holm_p_within_domain_four_references": 9.554117361539762e-63
+      }
+    },
+    "historical_RF16_sdrl_rule_percent": 87.4,
+    "current_rule_execution": "Original final Aero Gym exported-actor binding, not Aero MuJoCo"
+  },
+  "checkpoint_note": "48M (3D) and 24M (Aero) Medium checkpoints were chosen after seeing per-checkpoint Hard curves; equal-budget endpoints: 3D 80M 51.2/65.0, Aero 82M 36.6/59.3",
+  "rule_identity": "Claude Opus5.5, M5_claude/frozen.json; unchanged Gym rules with explicit backend binding",
+  "paired_current_opus": {
+    "3d": {
+      "medium_pure": {
+        "n": 2000,
+        "diff_pp": -14.149999999999999,
+        "ci95": [
+          -16.85,
+          -11.3
+        ],
+        "sdrl_only": 289,
+        "base_only": 572,
+        "mcnemar_exact_p": 3.0450263997174624e-22,
+        "direct_initial_hash_matches": 2000,
+        "mean_arrival_time_difference_s_common_success": 5.258415841584158,
+        "mcnemar_holm_p_within_domain_four_references": 3.0450263997174624e-22
+      },
+      "medium_residual": {
+        "n": 2000,
+        "diff_pp": -16.5,
+        "ci95": [
+          -19.3,
+          -13.65
+        ],
+        "sdrl_only": 252,
+        "base_only": 582,
+        "mcnemar_exact_p": 7.568234541966493e-31,
+        "direct_initial_hash_matches": 2000,
+        "mean_arrival_time_difference_s_common_success": 5.246598639455782,
+        "mcnemar_holm_p_within_domain_four_references": 1.5136469083932985e-30
+      },
+      "nn": {
+        "n": 2000,
+        "diff_pp": -32.35,
+        "ci95": [
+          -34.849999999999994,
+          -29.849999999999998
+        ],
+        "sdrl_only": 99,
+        "base_only": 746,
+        "mcnemar_exact_p": 1.530959258104133e-123,
+        "direct_initial_hash_matches": 2000,
+        "mean_arrival_time_difference_s_common_success": 5.31489898989899,
+        "mcnemar_holm_p_within_domain_four_references": 4.5928777743123986e-123
+      },
+      "historical_rf16": {
+        "n": 2000,
+        "diff_pp": -34.4,
+        "ci95": [
+          -37.0,
+          -31.85
+        ],
+        "sdrl_only": 98,
+        "base_only": 786,
+        "mcnemar_exact_p": 3.982283927947885e-134,
+        "direct_initial_hash_matches": 2000,
+        "mean_arrival_time_difference_s_common_success": 4.903445378151261,
+        "mcnemar_holm_p_within_domain_four_references": 1.592913571179154e-133
+      }
+    },
+    "aero": {
+      "medium_pure": {
+        "n": 1000,
+        "diff_pp": 26.6,
+        "ci95": [
+          23.599999999999998,
+          29.599999999999998
+        ],
+        "sdrl_only": 283,
+        "base_only": 17,
+        "mcnemar_exact_p": 2.3885293403849406e-63,
+        "direct_initial_hash_matches": 1000,
+        "mean_arrival_time_difference_s_common_success": 1.8751200000000003,
+        "mcnemar_holm_p_within_domain_four_references": 9.554117361539762e-63
+      },
+      "medium_residual": {
+        "n": 1000,
+        "diff_pp": 21.5,
+        "ci95": [
+          18.7,
+          24.3
+        ],
+        "sdrl_only": 233,
+        "base_only": 18,
+        "mcnemar_exact_p": 7.830078709815781e-49,
+        "direct_initial_hash_matches": 1000,
+        "mean_arrival_time_difference_s_common_success": 1.7208888888888887,
+        "mcnemar_holm_p_within_domain_four_references": 2.3490236129447343e-48
+      },
+      "nn": {
+        "n": 1000,
+        "diff_pp": 1.7999999999999998,
+        "ci95": [
+          -0.1,
+          3.8
+        ],
+        "sdrl_only": 58,
+        "base_only": 40,
+        "mcnemar_exact_p": 0.0854105891128046,
+        "direct_initial_hash_matches": 0,
+        "mean_arrival_time_difference_s_common_success": 0.23147058823529412,
+        "mcnemar_holm_p_within_domain_four_references": 0.0854105891128046
+      },
+      "historical_rf16": {
+        "n": 1000,
+        "diff_pp": 3.4000000000000004,
+        "ci95": [
+          1.5,
+          5.4
+        ],
+        "sdrl_only": 68,
+        "base_only": 34,
+        "mcnemar_exact_p": 0.000986536808184603,
+        "direct_initial_hash_matches": 0,
+        "mean_arrival_time_difference_s_common_success": 0.1299404761904762,
+        "mcnemar_holm_p_within_domain_four_references": 0.001973073616369206
+      }
+    }
+  },
+  "source_final_table_sha256": "29b1333baff956767ca521c05e38bcc943c6e2035817cf939f25bc24ff7da798",
+  "historical_final_table_unchanged": true,
+  "separate_true_aero_mujoco": {
+    "status": "complete",
+    "domain": "aero",
+    "backend": "MuJoCo V14",
+    "n": 2000,
+    "success": 566,
+    "success_percent": 28.3,
+    "outcomes": {
+      "caught": 1374,
+      "goal": 566,
+      "crash": 25,
+      "timeout": 35
+    },
+    "mean_switches": 15.9465,
+    "policy": "M5_claude__aero",
+    "policy_sha256": "eb36cd3806adaee84e67d5e836baae5de25695b39483c9b5eb2e7e3637b461ba",
+    "expert_manifests": {
+      "pure": "a10b8a179816b51f4ffa3f7120f84c989ced3c0a78773f28d89bcfeb0616eef7",
+      "residual": "2ade024440a77089239cf401cde8144083ca4ab725777a0fc52cf9d75761a949"
+    },
+    "feature_projection_sha256": "2cacfeb06eb48df5294b4c9353f4f6179cc722e4303f098ec6eb56666891a680",
+    "zero_shot_cross_backend_transfer": true,
+    "wall_s": 54.91371393203735
+  },
+  "notes": [
+    "3D current RULE is a zero-shot Gym-to-V14 transfer; do not describe it as a V14-trained LLM rule.",
+    "The mixed-backend final panel retains original case libraries, baseline checkpoints and Hard-selection disclosure.",
+    "Source RF16 table is preserved verbatim; old paired RULE intervals are replaced by freshly computed Opus intervals in this derived file."
+  ]
+}

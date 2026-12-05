@@ -1,0 +1,148 @@
+[
+  {
+    "id": "M5_claude__3d",
+    "features": [
+      "tgo_min",
+      "dmiss_lag_sat",
+      "arb_score"
+    ]
+  },
+  {
+    "id": "M5_claude__aero",
+    "features": [
+      "alt_pred_pure",
+      "threat_tgo",
+      "escape_score_res",
+      "lateral_position_scaled",
+      "goal_heading_err",
+      "pure_u0",
+      "goal_distance_scaled"
+    ]
+  },
+  {
+    "id": "M5_fable_5__3d",
+    "features": [
+      "mm_coast",
+      "surv4"
+    ]
+  },
+  {
+    "id": "M5_fable_5__aero",
+    "features": [
+      "delta_u0",
+      "pn_residual_norm",
+      "p1_los_rate_z_scaled",
+      "threat_goal_ratio",
+      "pure_u1",
+      "delta_u1"
+    ]
+  },
+  {
+    "id": "M5_fable_5_2__3d",
+    "features": [
+      "arb_n_closing",
+      "arb_min_tca_active",
+      "norm_diff",
+      "pure_evade_threat",
+      "arb_minmiss_pn",
+      "arb_miss_adv_pn",
+      "pm_dem_adv_pure"
+    ]
+  },
+  {
+    "id": "M5_fable_5_2__aero",
+    "features": [
+      "max_pursuer_closing",
+      "delta_u0",
+      "pure_u0",
+      "pure_u1",
+      "min_pursuer_distance"
+    ]
+  },
+  {
+    "id": "M5_gpt_6_1__3d",
+    "features": [
+      "reachable_interception_pressure",
+      "threat_radial_escape_advantage",
+      "pn_residual_norm",
+      "lag_efficiency_balance"
+    ]
+  },
+  {
+    "id": "M5_gpt_6_1__aero",
+    "features": [
+      "ppo_floor_4s_m",
+      "pn_floor_4s_m",
+      "p1_evasion_gain_m",
+      "p2_evasion_gain_m",
+      "pn_residual_norm",
+      "threat_tgo_s",
+      "max_pursuer_closing",
+      "delta_u0",
+      "linear_miss_m",
+      "goal_tracking_advantage",
+      "goal_time_to_go",
+      "pure_norm"
+    ]
+  },
+  {
+    "id": "M5_gpt_6__3d",
+    "features": [
+      "goal_distance_scaled",
+      "max_pursuer_closing",
+      "min_pursuer_distance",
+      "physics_margin_exact"
+    ]
+  },
+  {
+    "id": "M5_gpt_6__aero",
+    "features": [
+      "goal_distance_scaled",
+      "closest_intercept_seconds",
+      "pure_u0",
+      "p2_los_z",
+      "aero_dual_expert_miss_goal",
+      "delta_u0",
+      "pure_norm",
+      "goal_turn_adv",
+      "goal_intercept_adv"
+    ]
+  },
+  {
+    "id": "M5_gpt_5_6__3d",
+    "features": [
+      "pulse_cpa_goal_score",
+      "expert_acceleration_slew_ratio",
+      "nearest_closing_time_s"
+    ]
+  },
+  {
+    "id": "M5_gpt_5_6__aero",
+    "features": [
+      "delta_norm",
+      "capture_before_goal_margin",
+      "phys_goal_adv_1p5",
+      "time_energy_threat_margin"
+    ]
+  },
+  {
+    "id": "M5_deepseek__3d",
+    "features": [
+      "pn_adv",
+      "pure_norm",
+      "min_pursuer_distance",
+      "cmd_gap"
+    ]
+  },
+  {
+    "id": "M5_deepseek__aero",
+    "features": [
+      "delta_norm",
+      "goal_distance_scaled",
+      "p1_time_to_go",
+      "pursuer_threat_tgo",
+      "pure_u0",
+      "miss_delta"
+    ]
+  }
+]

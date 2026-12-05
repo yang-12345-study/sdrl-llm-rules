@@ -1,0 +1,119 @@
+[
+  {
+    "id": "3d__flip_rootTTT",
+    "target_path": "rootTTT",
+    "domain": "3d",
+    "success": 606,
+    "success_percent": 60.6,
+    "baseline_percent": 67.0,
+    "difference_pp": -6.4
+  },
+  {
+    "id": "3d__flip_rootTTFT",
+    "target_path": "rootTTFT",
+    "domain": "3d",
+    "success": 513,
+    "success_percent": 51.3,
+    "baseline_percent": 67.0,
+    "difference_pp": -15.7
+  },
+  {
+    "id": "3d__flip_rootTTFF",
+    "target_path": "rootTTFF",
+    "domain": "3d",
+    "success": 514,
+    "success_percent": 51.4,
+    "baseline_percent": 67.0,
+    "difference_pp": -15.6
+  },
+  {
+    "id": "3d__flip_rootTF",
+    "target_path": "rootTF",
+    "domain": "3d",
+    "success": 672,
+    "success_percent": 67.2,
+    "baseline_percent": 67.0,
+    "difference_pp": 0.2
+  },
+  {
+    "id": "3d__flip_rootF",
+    "target_path": "rootF",
+    "domain": "3d",
+    "success": 645,
+    "success_percent": 64.5,
+    "baseline_percent": 67.0,
+    "difference_pp": -2.5
+  },
+  {
+    "id": "aero__flip_rootT",
+    "target_path": "rootT",
+    "domain": "aero",
+    "success": 912,
+    "success_percent": 91.2,
+    "baseline_percent": 91.2,
+    "difference_pp": 0.0
+  },
+  {
+    "id": "aero__flip_rootFTT",
+    "target_path": "rootFTT",
+    "domain": "aero",
+    "success": 788,
+    "success_percent": 78.8,
+    "baseline_percent": 91.2,
+    "difference_pp": -12.4
+  },
+  {
+    "id": "aero__flip_rootFTFTT",
+    "target_path": "rootFTFTT",
+    "domain": "aero",
+    "success": 871,
+    "success_percent": 87.1,
+    "baseline_percent": 91.2,
+    "difference_pp": -4.1
+  },
+  {
+    "id": "aero__flip_rootFTFTF",
+    "target_path": "rootFTFTF",
+    "domain": "aero",
+    "success": 769,
+    "success_percent": 76.9,
+    "baseline_percent": 91.2,
+    "difference_pp": -14.3
+  },
+  {
+    "id": "aero__flip_rootFTFF",
+    "target_path": "rootFTFF",
+    "domain": "aero",
+    "success": 868,
+    "success_percent": 86.8,
+    "baseline_percent": 91.2,
+    "difference_pp": -4.4
+  },
+  {
+    "id": "aero__flip_rootFFT",
+    "target_path": "rootFFT",
+    "domain": "aero",
+    "success": 919,
+    "success_percent": 91.9,
+    "baseline_percent": 91.2,
+    "difference_pp": 0.7
+  },
+  {
+    "id": "aero__flip_rootFFFT",
+    "target_path": "rootFFFT",
+    "domain": "aero",
+    "success": 914,
+    "success_percent": 91.4,
+    "baseline_percent": 91.2,
+    "difference_pp": 0.2
+  },
+  {
+    "id": "aero__flip_rootFFFF",
+    "target_path": "rootFFFF",
+    "domain": "aero",
+    "success": 899,
+    "success_percent": 89.9,
+    "baseline_percent": 91.2,
+    "difference_pp": -1.3
+  }
+]
